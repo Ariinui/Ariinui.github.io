@@ -982,6 +982,13 @@ nav a:hover {
     border-radius: 6px;
 }
 
+.nom-christ {
+    text-decoration: underline;
+    text-decoration-color: #4dabff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
 .verse-fr sup {
     color: #4dabff;
     font-weight: 600;

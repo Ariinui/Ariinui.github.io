@@ -2862,6 +2862,59 @@ def bom_next_chapter_file(book_idx, chap_idx):
         return f'chapter_{book_idx + 1}_1.html'
     return None
 
+# --- Noms et titres du Christ soulignes en bleu (Livre de Mormon francais) ---
+# Titres clairs : soulignes partout. Expressions de plusieurs mots : casse
+# ignoree ; mot seul : majuscule obligatoire. Inclut les formulations
+# reellement presentes dans le texte (ex. "Chef eternel", "Dieu vrai et vivant").
+CHRIST_TITLES = """Tout-Puissant|Dieu Tout-Puissant|Alpha et Oméga|Christ|Christ Jésus|Christ le Fils
+Créateur|Père Éternel|Dieu Éternel|Tête Éternelle|Chef éternel|Juge Éternel|Père du ciel
+Père du ciel et de la terre|Fondateur de la Paix|Dieu|Dieu d'Abraham|Dieu d'Abraham, d'Isaac et de Jacob
+Dieu d'Abraham, et d'Isaac, et de Jacob|Dieu d'Abraham, d'Isaac et le Dieu de Jacob
+Dieu d'Abraham, et le Dieu d'Isaac, et le Dieu de Jacob|Dieu d'Isaac|Dieu d'Israël|Dieu de Jacob
+Dieu des miracles|Dieu de la nature|Dieu de toute la terre|Bon berger|Grand Créateur|Grand Esprit
+Saint Enfant|Saint Dieu|Saint Messie|Saint d'Israël|Saint de Jacob|Emmanuel|Jéhovah|Jésus|Jésus-Christ
+Gardien de la porte|Roi du ciel|Agneau|Agneau de Dieu|Seigneur|Seigneur Dieu|Seigneur Dieu Tout-Puissant
+Seigneur Dieu Omnipotent|Seigneur Dieu des Armées|Seigneur Jéhovah|Seigneur Jésus|Seigneur Jésus-Christ
+Seigneur des Armées|Seigneur de la Vigne|Seigneur Omnipotent|Médiateur|Messie|Dieu Puissant
+Puissant d'Israël|Puissant de Jacob|Très-Haut|Dieu Très-Haut|Fils Unique du Père|Fils Unique
+Prince de la Paix|Rédempteur|Rédempteur d'Israël|Rédempteur, le Saint d'Israël|Rédempteur du monde
+Sauveur|Sauveur Jésus-Christ|Sauveur du monde|Fils de Dieu|Fils de la Justice|Fils du Père Éternel
+Fils du Dieu Éternel|Fils du Dieu Vivant|Fils du Dieu Très-Haut|Être Suprême|Créateur Suprême
+Vrai et Vivant Dieu|Dieu vrai et vivant|Vrai Messie|Vrai Berger|grand et véritable berger|Vrai Cep|Alpha et l'Oméga|Christ, le Fils|Dieu de miracles|Dieu saint|Sauveur, Jésus-Christ""".replace(chr(10), '|').split('|')
+
+# Mots ambigus : soulignes UNIQUEMENT au verset indique.
+CHRIST_AMBIGUOUS = {
+    ('Mosiah', 4, 19): ['Être'],
+    ('2 Néphi', 31, 15): ['Bien-aimé'],
+    ('Hélaman', 5, 47): ['Bien-Aimé'],
+    ('2 Néphi', 31, 11): ['Fils Bien-aimé'],
+    ('2 Néphi', 19, 6): ['Conseiller', 'Père', 'Admirable'],
+    ('Jacob', 7, 22): ['Père'],
+    ('Jacob', 4, 17): ['Tête', 'la principale'],
+    ('2 Néphi', 2, 10): ['Saint'],
+    ('3 Néphi', 22, 5): ['Époux'],
+    ('2 Néphi', 16, 5): ['Roi'],
+    ('3 Néphi', 11, 8): ['Homme'],
+    ('Jacob', 5, 4): ['Maître'],
+    ('1 Néphi', 22, 20): ['Prophète'],
+    ('1 Néphi', 15, 15): ['Rocher'],
+    ('1 Néphi', 13, 41): ['Berger'],
+    ('2 Néphi', 31, 13): ['Fils'],
+    ('Jacob', 4, 16): ['Pierre'],
+}
+
+def christ_title_pattern(title, ignore_case):
+    pattern = re.escape(title).replace("'", "['’]").replace(r'\ ', r'\s+')
+    return f'(?i:{pattern})' if ignore_case else pattern
+
+def underline_christ_names(text, ref=None):
+    # Une seule passe, expression la plus longue d'abord : pas de chevauchement.
+    candidates = [(t, ' ' in t and t != 'Fils de Dieu') for t in CHRIST_TITLES]
+    candidates += [(t, True) for t in CHRIST_AMBIGUOUS.get(ref, [])]
+    candidates.sort(key=lambda c: len(c[0]), reverse=True)
+    regex = r'(?<![\w-])(?:' + '|'.join(christ_title_pattern(*c) for c in candidates) + r')(?![\w-])'
+    return re.sub(regex, lambda m: f'<span class="nom-christ">{m.group(0)}</span>', text)
+
 # --- Volume 2 : Livre de Mormon francais seul, avec signets vers le guide ---
 
 for book_idx, book in enumerate(bom_book_data, 1):
@@ -2870,8 +2923,9 @@ for book_idx, book in enumerate(bom_book_data, 1):
         for verse in chapter['verses']:
             verse_num, verse_text = split_verse_number(verse['francais'])
             if verse_num is None:
-                verses_html += f'<p class="verse-fr">{verse_text}</p>'
+                verses_html += f'<p class="verse-fr">{underline_christ_names(verse_text)}</p>'
                 continue
+            verse_text = underline_christ_names(verse_text, (book_display_title(book['book_title']), chap_idx, verse_num))
             verses_html += f'<p class="verse-fr" id="v{verse_num}">'
             verses_html += f'<sup>{verse_num}</sup>{verse_text}'
             anchor = guide_verse_index.get((book_idx, chap_idx, verse_num))
@@ -2906,7 +2960,7 @@ for book_idx, book in enumerate(bom_book_data, 1):
 
         introduction_html = ''
         if chapter['introduction']:
-            introduction_html = f'<p class="verse-fr introduction">{chapter["introduction"]["francais"]}</p>'
+            introduction_html = f'<p class="verse-fr introduction">{underline_christ_names(chapter["introduction"]["francais"])}</p>'
 
         prev_link = f'<a href="chapter_{book_idx}_{chap_idx-1}.html">Chapitre precedent</a>' if chap_idx > 1 else ''
         next_link = f'<a href="chapter_{book_idx}_{chap_idx+1}.html">Chapitre suivant</a>' if chap_idx < len(book['chapters']) else ''
@@ -4076,6 +4130,13 @@ nav a:hover {
     font-style: italic;
     padding: 10px;
     border-radius: 6px;
+}
+
+.nom-christ {
+    text-decoration: underline;
+    text-decoration-color: #4dabff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
 }
 
 .verse-fr sup {
