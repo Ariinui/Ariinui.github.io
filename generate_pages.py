@@ -2962,12 +2962,21 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     letters = [l for l, _ in ch['lines']]
     n = len(letters)
     # Pivot : la ou les lignes du centre
-    pivots = {n // 2} if n % 2 else {n // 2 - 1, n // 2}
+    # = ligne(s) de la plus haute lettre simple (E, F...) la/les plus proche(s) du centre
+    _bases = [l.rstrip("'") for l in letters]
+    _top = max((b for b in _bases if len(b) == 1 and b.isupper()), default=None)
+    _cands = [i for i, b in enumerate(_bases) if b == _top] or list(range(n))
+    _d = min(abs(i - (n - 1) / 2) for i in _cands)
+    pivots = {i for i in _cands if abs(i - (n - 1) / 2) <= _d + 1}
     rows, pos = '', 0
     for i, (letter, text) in enumerate(ch['lines']):
         verse = next(v for b, v in bounds if pos < b)
         pos += len(_chiasme_norm(text)) + 1
-        level = min(i, n - 1 - i)
+        base = letter.rstrip("'")
+        if base[:1].isupper():
+            level = ord(base[0]) - ord('A') + (1 if base[1:2].islower() else 0)
+        else:  # sous-lettres (w1, x2...) : un cran sous la plus haute majuscule
+            level = max(ord(l[0]) - ord('A') for l in letters if l[:1].isupper()) + 1
         body = underline_christ_names(text, (book_display_title(book_title), chap_idx, verse))
         cls = 'chiasme-line chiasme-pivot' if i in pivots else 'chiasme-line'
         rows += (f'<div class="{cls}" style="--lvl:{level}">'
