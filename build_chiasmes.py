@@ -251,26 +251,29 @@ def build(block):
     vt = verse_texts(book, int(chap))
     full = ' '.join(vt[v] for v in verses)
     nfull, idx = norm_map(full)
-    labels, starts, pos = [], [], 0
+    labels, starts, pos, piv = [], [], 0, []
     for l in lines[1:]:
         lab, frag = l.split('|', 1)
         nf, _ = norm_map(frag.strip())
         k = nfull.find(nf, pos)
         if k < 0:
             return None, f'{lines[0]} : introuvable « {frag} »'
+        if lab.endswith('*'):  # pivot marque a la main
+            lab = lab[:-1]; piv.append(len(labels))
         labels.append(lab); starts.append(k); pos = k + len(nf)
     starts[0] = 0
     cuts = [idx[k] for k in starts] + [len(full)]
     # 2e occurrence d'une etiquette -> prime
     seen, out = set(), []
     for i, lab in enumerate(labels):
-        shown = lab + "'" if lab in seen else lab
+        shown = lab + "'" if (lab in seen and not lab.endswith("'")) else lab
         seen.add(lab)
         out.append([shown, full[cuts[i]:cuts[i + 1]].strip()])
-    pattern = ''.join(l[0] for l in labels if l[0].isupper() and len(l) == 1)
+    pattern = ''.join(l[0] for l in labels if l[0].isupper() and len(l.rstrip("'")) == 1)
     cid = f'{bk.lower()}{chap}_{vr}'
     return {'id': cid, 'book_idx': book, 'chapter': int(chap), 'verses': verses,
-            'pattern': pattern, 'source': src.strip() or SRC, 'lines': out}, None
+            'pattern': pattern, 'source': src.strip() or SRC, 'lines': out,
+            **({'pivots': piv} if piv else {})}, None
 
 
 if __name__ == '__main__':

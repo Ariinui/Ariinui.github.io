@@ -1316,7 +1316,7 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
 .chiasme-line {
     display: flex;
     gap: 8px;
-    margin: 0 0 0.55em calc(var(--lvl, 0) * 1.1em);
+    margin: 0 0 0.55em calc(var(--lvl, 0) * var(--step, 1.1em));
     line-height: 1.5;
 }
 .chiasme-letter {

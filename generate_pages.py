@@ -2968,6 +2968,8 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     _cands = [i for i, b in enumerate(_bases) if b == _top] or list(range(n))
     _d = min(abs(i - (n - 1) / 2) for i in _cands)
     pivots = {i for i in _cands if abs(i - (n - 1) / 2) <= _d + 1}
+    if ch.get('pivots'):  # pivot marque a la main dans la liste
+        pivots = set(ch['pivots'])
     rows, pos = '', 0
     for i, (letter, text) in enumerate(ch['lines']):
         verse = next(v for b, v in bounds if pos < b)
@@ -2987,7 +2989,9 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     vlist = ' '.join(f'v{v}' for v in ch['verses'])
     tag = (f'<button type="button" class="chiasme-tag" data-chiasme-id="{ch["id"]}" '
            f'title="Afficher la structure du chiasme">Chiasme {ch["pattern"]}</button>')
-    block = (f'<div class="chiasme-struct" id="chiasme-{ch["id"]}" data-chiasme-verses="{vlist}" hidden>'
+    _maxlvl = max(int(re.search(r'--lvl:(\d+)', r).group(1)) for r in re.findall(r'--lvl:\d+', rows)) or 1
+    _step = round(min(1.1, 6.0 / _maxlvl), 3)  # retrait total plafonne (~6em) pour les longs chiasmes
+    block = (f'<div class="chiasme-struct" id="chiasme-{ch["id"]}" data-chiasme-verses="{vlist}" style="--step:{_step}em" hidden>'
              f'<button type="button" class="chiasme-tag chiasme-close" data-chiasme-id="{ch["id"]}" '
              f'title="Revenir aux versets">Chiasme {ch["pattern"]} — versets {vrange} ✕</button>'
              f'{rows}<div class="chiasme-source">{ch.get("source", "")}</div></div>')
@@ -4562,7 +4566,7 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
 .chiasme-line {
     display: flex;
     gap: 8px;
-    margin: 0 0 0.55em calc(var(--lvl, 0) * 1.1em);
+    margin: 0 0 0.55em calc(var(--lvl, 0) * var(--step, 1.1em));
     line-height: 1.5;
 }
 .chiasme-letter {
