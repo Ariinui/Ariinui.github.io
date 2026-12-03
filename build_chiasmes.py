@@ -282,9 +282,7 @@ if __name__ == '__main__':
     spec = SPEC
     # Fichier optionnel : chiasmes_spec.txt (meme format, colle depuis une autre IA)
     try:
-        spec += '
-==
-' + open('chiasmes_spec.txt', encoding='utf8').read()
+        spec += '\n==\n' + open('chiasmes_spec.txt', encoding='utf8').read()
     except FileNotFoundError:
         pass
     for blk in spec.split('=='):
