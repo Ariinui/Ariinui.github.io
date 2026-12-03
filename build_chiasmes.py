@@ -234,7 +234,7 @@ def verse_texts(book, chap):
     h = open(f'chapters-fr/chapter_{book}_{chap}.html', encoding='utf8').read()
     res = {}
     for m in re.finditer(r'<p class="verse-fr" id="v(\d+)"[^>]*>(.*?)</p>', h, re.S):
-        t = re.sub(r'<button class="chiasme-tag.*?</button>', '', m.group(2), flags=re.S)
+        t = re.sub(r'<button[^>]*chiasme-tag.*?</button>', '', m.group(2), flags=re.S)
         t = re.sub(r'<a class="bookmark.*?</a>', '', t, flags=re.S)
         t = re.sub(r'<sup>.*?</sup>', '', t, flags=re.S)
         res[int(m.group(1))] = html.unescape(re.sub(r'<[^>]+>', '', t)).strip()
