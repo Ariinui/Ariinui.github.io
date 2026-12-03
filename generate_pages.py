@@ -2915,11 +2915,96 @@ def underline_christ_names(text, ref=None):
     regex = r'(?<![\w-])(?:' + '|'.join(christ_title_pattern(*c) for c in candidates) + r')(?![\w-])'
     return re.sub(regex, lambda m: f'<span class="nom-christ">{m.group(0)}</span>', text)
 
+# --- Chiasmes (LdM francais) : chiasmes.json, une entree par chiasme ---
+# Chaque ligne A/B/.../B'/A' = mots EXACTS des versets, dans l'ordre ; les
+# lignes mises bout a bout doivent redonner tout le texte des versets
+# (verifie ci-dessous, sinon le chiasme est ignore avec un avertissement).
+# Affichage : etiquette "Chiasme" au 1er verset (visible seulement si
+# l'interrupteur "Chiasmes" du menu "..." est active) ; un clic remplace les
+# versets par la structure en escalier, le(s) pivot(s) soulignes en bleu.
+ICON_CHIASME = ('<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" '
+                'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+                'stroke-linejoin="round"><path d="M4 4h16M7 9h10M10 14h4M7 19h10"></path></svg>')
+CHIASME_TOGGLE_ROW = ('<button type="button" class="menu-row" data-chiasme-toggle '
+                      'role="menuitemcheckbox" aria-checked="false">'
+                      f'<span class="menu-row-icon chiasme-icon">{ICON_CHIASME}</span>'
+                      '<span class="menu-row-label">Chiasmes</span>'
+                      '<span class="menu-row-switch" aria-hidden="true"></span>'
+                      '</button>')
+
+try:
+    with open('chiasmes.json', encoding='utf-8') as _cf:
+        CHIASMES = json.load(_cf)
+except FileNotFoundError:
+    CHIASMES = []
+# (book_idx, chap) -> {premier_verset: chiasme}
+CHIASMES_BY_START = {}
+for _c in CHIASMES:
+    CHIASMES_BY_START.setdefault((_c['book_idx'], _c['chapter']), {})[_c['verses'][0]] = _c
+
+
+def _chiasme_norm(s):
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def render_chiasme(ch, verse_texts, book_title, chap_idx):
+    # verse_texts : {num: texte brut du verset}. Renvoie (etiquette, bloc)
+    # ou None si les lignes ne correspondent pas exactement au texte.
+    full = _chiasme_norm(' '.join(verse_texts[v] for v in ch['verses']))
+    if _chiasme_norm(' '.join(t for _, t in ch['lines'])) != full:
+        print(f"AVERTISSEMENT chiasme {ch['id']} ignore : lignes != texte des versets")
+        return None
+    # Verset de chaque ligne (pour les noms du Christ ambigus, par verset)
+    bounds, pos = [], 0
+    for v in ch['verses']:
+        pos += len(_chiasme_norm(verse_texts[v])) + 1
+        bounds.append((pos, v))
+    letters = [l for l, _ in ch['lines']]
+    n = len(letters)
+    # Pivot : la ou les lignes du centre
+    pivots = {n // 2} if n % 2 else {n // 2 - 1, n // 2}
+    rows, pos = '', 0
+    for i, (letter, text) in enumerate(ch['lines']):
+        verse = next(v for b, v in bounds if pos < b)
+        pos += len(_chiasme_norm(text)) + 1
+        level = min(i, n - 1 - i)
+        body = underline_christ_names(text, (book_display_title(book_title), chap_idx, verse))
+        cls = 'chiasme-line chiasme-pivot' if i in pivots else 'chiasme-line'
+        rows += (f'<div class="{cls}" style="--lvl:{level}">'
+                 f'<span class="chiasme-letter">{letter}</span>'
+                 f'<span class="chiasme-text">{body}</span></div>')
+    vrange = (f"{ch['verses'][0]}-{ch['verses'][-1]}" if len(ch['verses']) > 1
+              else str(ch['verses'][0]))
+    vlist = ' '.join(f'v{v}' for v in ch['verses'])
+    tag = (f'<button type="button" class="chiasme-tag" data-chiasme-id="{ch["id"]}" '
+           f'title="Afficher la structure du chiasme">Chiasme {ch["pattern"]}</button>')
+    block = (f'<div class="chiasme-struct" id="chiasme-{ch["id"]}" data-chiasme-verses="{vlist}" hidden>'
+             f'<button type="button" class="chiasme-tag chiasme-close" data-chiasme-id="{ch["id"]}" '
+             f'title="Revenir aux versets">Chiasme {ch["pattern"]} — versets {vrange} ✕</button>'
+             f'{rows}<div class="chiasme-source">{ch.get("source", "")}</div></div>')
+    return tag, block
+
+
 # --- Volume 2 : Livre de Mormon francais seul, avec signets vers le guide ---
 
 for book_idx, book in enumerate(bom_book_data, 1):
     for chap_idx, chapter in enumerate(book['chapters'], 1):
         verses_html = ''
+        # Chiasmes de ce chapitre : etiquette au 1er verset, bloc apres le dernier
+        chiasme_tags, chiasme_blocks = {}, {}
+        _chap_chiasmes = CHIASMES_BY_START.get((book_idx, chap_idx), {})
+        if _chap_chiasmes:
+            _raw = {}
+            for _v in chapter['verses']:
+                _n, _t = split_verse_number(_v['francais'])
+                if _n is not None:
+                    _raw[_n] = _t
+            for _start, _ch in _chap_chiasmes.items():
+                if all(v in _raw for v in _ch['verses']):
+                    _r = render_chiasme(_ch, _raw, book['book_title'], chap_idx)
+                    if _r:
+                        chiasme_tags[_start] = _r[0]
+                        chiasme_blocks.setdefault(_ch['verses'][-1], []).append(_r[1])
         for verse in chapter['verses']:
             verse_num, verse_text = split_verse_number(verse['francais'])
             if verse_num is None:
@@ -2927,6 +3012,7 @@ for book_idx, book in enumerate(bom_book_data, 1):
                 continue
             verse_text = underline_christ_names(verse_text, (book_display_title(book['book_title']), chap_idx, verse_num))
             verses_html += f'<p class="verse-fr" id="v{verse_num}">'
+            verses_html += chiasme_tags.get(verse_num, '')
             verses_html += f'<sup>{verse_num}</sup>{verse_text}'
             anchor = guide_verse_index.get((book_idx, chap_idx, verse_num))
             if anchor:
@@ -2957,6 +3043,7 @@ for book_idx, book in enumerate(bom_book_data, 1):
                 guide8_link = f'../guide8/chapters/chapter_{book_idx}_{chap_idx}.html#{anchor8}'
                 verses_html += bookmark_link(guide8_link, 'guide8', "Voir BOM Minute", f'{book_idx}_{chap_idx}_{verse_num}_guide8')
             verses_html += '</p>'
+            verses_html += ''.join(chiasme_blocks.get(verse_num, []))
 
         introduction_html = ''
         if chapter['introduction']:
@@ -2968,7 +3055,7 @@ for book_idx, book in enumerate(bom_book_data, 1):
         next_chapter_attr = f' data-next-chapter-href="{next_chapter_file}"' if next_chapter_file else ''
 
         display_chapter_title = chapter_display_title(book['book_title'], chapter['title'])
-        html = PAGE_HEAD.format(title=display_chapter_title, styles_href='../styles.css', script_href='../script.js', lang='fr', extra_controls=TEXT_SIZE_CONTROL + BOOKMARK_FILTER_CONTROL)
+        html = PAGE_HEAD.format(title=display_chapter_title, styles_href='../styles.css', script_href='../script.js', lang='fr', extra_controls=TEXT_SIZE_CONTROL + BOOKMARK_FILTER_CONTROL + CHIASME_TOGGLE_ROW)
         html += f'    <div class="chapter-book-name">{book_display_title(book["book_title"])}</div>\n'
         html += f'    <h2 class="chapter-title">Chapitre {chap_idx}</h2>\n'
         html += f'<div class="verses-fr" data-book-idx="{book_idx}" data-chapter-idx="{chap_idx}" data-global-chapter="{BOM_CHAPTER_GLOBAL_INDEX[(book_idx, chap_idx)]}" data-volume-key="french" data-volume-title="Livre de Mormon (français)"{next_chapter_attr}>'
@@ -4441,6 +4528,48 @@ html[data-hide-bookmark-guide6] .bookmark-guide6 { display: none; }
 html[data-hide-bookmark-guide7] .bookmark-guide7 { display: none; }
 html[data-hide-bookmark-guide8] .bookmark-guide8 { display: none; }
 
+/* Chiasmes : etiquette visible seulement si l'interrupteur est active */
+.chiasme-icon { color: #4dabff; }
+.chiasme-tag {
+    display: none;
+    font: inherit;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #4dabff;
+    background: transparent;
+    border: 1px solid #4dabff;
+    border-radius: 999px;
+    padding: 1px 8px;
+    margin-right: 6px;
+    vertical-align: middle;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+html[data-show-chiasmes] .chiasme-tag { display: inline-block; }
+html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
+.chiasme-struct { margin: 0.6em 0 1.2em; }
+.chiasme-struct[hidden], .verse-fr[hidden] { display: none; }
+.chiasme-line {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 0.55em calc(var(--lvl, 0) * 1.1em);
+    line-height: 1.5;
+}
+.chiasme-letter {
+    flex: 0 0 auto;
+    min-width: 1.6em;
+    font-weight: 700;
+    color: #4dabff;
+}
+.chiasme-pivot .chiasme-text {
+    text-decoration: underline;
+    text-decoration-color: #4dabff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+.chiasme-source { font-size: 0.75em; opacity: 0.6; margin-top: 0.4em; }
+
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -
    juste une distinction visuelle legere, le reste vient du style generique
@@ -5110,6 +5239,9 @@ js_content = '''
             }
         }
     }
+    if (localStorage.getItem('bukaAMoromona:showChiasmes') === '1') {
+        document.documentElement.setAttribute('data-show-chiasmes', '');
+    }
 })();
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -5128,6 +5260,48 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     }
+
+    // Interrupteur "Chiasmes" (desactive par defaut) + clic sur une
+    // etiquette : bascule versets <-> structure A/B/.../B'/A'.
+    var chiasmeRow = document.querySelector('[data-chiasme-toggle]');
+    if (chiasmeRow) {
+        var syncChiasme = function() {
+            chiasmeRow.setAttribute('aria-checked', localStorage.getItem('bukaAMoromona:showChiasmes') === '1' ? 'true' : 'false');
+        };
+        syncChiasme();
+        chiasmeRow.addEventListener('click', function() {
+            if (localStorage.getItem('bukaAMoromona:showChiasmes') === '1') {
+                localStorage.removeItem('bukaAMoromona:showChiasmes');
+                document.documentElement.removeAttribute('data-show-chiasmes');
+                [].slice.call(document.querySelectorAll('.chiasme-struct')).forEach(function(st) {
+                    if (!st.hidden) { toggleChiasme(st); }
+                });
+            } else {
+                localStorage.setItem('bukaAMoromona:showChiasmes', '1');
+                document.documentElement.setAttribute('data-show-chiasmes', '');
+            }
+            syncChiasme();
+        });
+    }
+    function toggleChiasme(st) {
+        var open = st.hidden;
+        st.hidden = !open;
+        st.getAttribute('data-chiasme-verses').split(' ').forEach(function(id) {
+            var v = document.getElementById(id);
+            if (v) { v.hidden = open; }
+        });
+        if (!open) {
+            var first = document.getElementById(st.getAttribute('data-chiasme-verses').split(' ')[0]);
+            if (first) { first.scrollIntoView({block: 'nearest'}); }
+        }
+    }
+    document.addEventListener('click', function(event) {
+        var tag = event.target.closest ? event.target.closest('.chiasme-tag') : null;
+        if (!tag) { return; }
+        event.preventDefault();
+        var st = document.getElementById('chiasme-' + tag.getAttribute('data-chiasme-id'));
+        if (st) { toggleChiasme(st); }
+    });
 
     [].slice.call(document.querySelectorAll('[data-bookmark-key]')).forEach(function(row) {
         var key = row.getAttribute('data-bookmark-key');

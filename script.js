@@ -20,6 +20,9 @@
             }
         }
     }
+    if (localStorage.getItem('bukaAMoromona:showChiasmes') === '1') {
+        document.documentElement.setAttribute('data-show-chiasmes', '');
+    }
 })();
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -38,6 +41,48 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     }
+
+    // Interrupteur "Chiasmes" (desactive par defaut) + clic sur une
+    // etiquette : bascule versets <-> structure A/B/.../B'/A'.
+    var chiasmeRow = document.querySelector('[data-chiasme-toggle]');
+    if (chiasmeRow) {
+        var syncChiasme = function() {
+            chiasmeRow.setAttribute('aria-checked', localStorage.getItem('bukaAMoromona:showChiasmes') === '1' ? 'true' : 'false');
+        };
+        syncChiasme();
+        chiasmeRow.addEventListener('click', function() {
+            if (localStorage.getItem('bukaAMoromona:showChiasmes') === '1') {
+                localStorage.removeItem('bukaAMoromona:showChiasmes');
+                document.documentElement.removeAttribute('data-show-chiasmes');
+                [].slice.call(document.querySelectorAll('.chiasme-struct')).forEach(function(st) {
+                    if (!st.hidden) { toggleChiasme(st); }
+                });
+            } else {
+                localStorage.setItem('bukaAMoromona:showChiasmes', '1');
+                document.documentElement.setAttribute('data-show-chiasmes', '');
+            }
+            syncChiasme();
+        });
+    }
+    function toggleChiasme(st) {
+        var open = st.hidden;
+        st.hidden = !open;
+        st.getAttribute('data-chiasme-verses').split(' ').forEach(function(id) {
+            var v = document.getElementById(id);
+            if (v) { v.hidden = open; }
+        });
+        if (!open) {
+            var first = document.getElementById(st.getAttribute('data-chiasme-verses').split(' ')[0]);
+            if (first) { first.scrollIntoView({block: 'nearest'}); }
+        }
+    }
+    document.addEventListener('click', function(event) {
+        var tag = event.target.closest ? event.target.closest('.chiasme-tag') : null;
+        if (!tag) { return; }
+        event.preventDefault();
+        var st = document.getElementById('chiasme-' + tag.getAttribute('data-chiasme-id'));
+        if (st) { toggleChiasme(st); }
+    });
 
     [].slice.call(document.querySelectorAll('[data-bookmark-key]')).forEach(function(row) {
         var key = row.getAttribute('data-bookmark-key');

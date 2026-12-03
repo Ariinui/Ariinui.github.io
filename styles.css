@@ -1291,6 +1291,48 @@ html[data-hide-bookmark-guide6] .bookmark-guide6 { display: none; }
 html[data-hide-bookmark-guide7] .bookmark-guide7 { display: none; }
 html[data-hide-bookmark-guide8] .bookmark-guide8 { display: none; }
 
+/* Chiasmes : etiquette visible seulement si l'interrupteur est active */
+.chiasme-icon { color: #4dabff; }
+.chiasme-tag {
+    display: none;
+    font: inherit;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #4dabff;
+    background: transparent;
+    border: 1px solid #4dabff;
+    border-radius: 999px;
+    padding: 1px 8px;
+    margin-right: 6px;
+    vertical-align: middle;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+html[data-show-chiasmes] .chiasme-tag { display: inline-block; }
+html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
+.chiasme-struct { margin: 0.6em 0 1.2em; }
+.chiasme-struct[hidden], .verse-fr[hidden] { display: none; }
+.chiasme-line {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 0.55em calc(var(--lvl, 0) * 1.1em);
+    line-height: 1.5;
+}
+.chiasme-letter {
+    flex: 0 0 auto;
+    min-width: 1.6em;
+    font-weight: 700;
+    color: #4dabff;
+}
+.chiasme-pivot .chiasme-text {
+    text-decoration: underline;
+    text-decoration-color: #4dabff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+.chiasme-source { font-size: 0.75em; opacity: 0.6; margin-top: 0.4em; }
+
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -
    juste une distinction visuelle legere, le reste vient du style generique
