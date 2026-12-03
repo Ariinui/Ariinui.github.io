@@ -6,7 +6,9 @@
 # avec un autre id sont conservees.
 import html, json, re, sys
 
-BOOKS = {'1Ne': 1, '2Ne': 2, 'Jacob': 3, 'Mosiah': 8, 'Alma': 9, 'Hel': 10}
+BOOKS = {'1Ne': 1, '2Ne': 2, 'Jacob': 3, 'Enos': 4, 'Jarom': 5, 'Omni': 6, 'PdM': 7,
+         'Mosiah': 8, 'Alma': 9, 'Hel': 10, '3Ne': 11, '4Ne': 12, 'Mormon': 13,
+         'Ether': 14, 'Moroni': 15}
 SRC = "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »"
 
 SPEC = """
@@ -241,7 +243,8 @@ def verse_texts(book, chap):
 
 def build(block):
     lines = [l for l in block.strip().splitlines() if l.strip()]
-    bk, chap, vr = lines[0].split()
+    head, _, src = lines[0].partition('|')
+    bk, chap, vr = head.split()
     a, _, b = vr.partition('-')
     verses = list(range(int(a), int(b or a) + 1))
     book = BOOKS[bk]
@@ -267,7 +270,7 @@ def build(block):
     pattern = ''.join(l[0] for l in labels if l[0].isupper() and len(l) == 1)
     cid = f'{bk.lower()}{chap}_{vr}'
     return {'id': cid, 'book_idx': book, 'chapter': int(chap), 'verses': verses,
-            'pattern': pattern, 'source': SRC, 'lines': out}, None
+            'pattern': pattern, 'source': src.strip() or SRC, 'lines': out}, None
 
 
 if __name__ == '__main__':
@@ -276,7 +279,17 @@ if __name__ == '__main__':
     except FileNotFoundError:
         existing = []
     new, errs = [], []
-    for blk in SPEC.split('=='):
+    spec = SPEC
+    # Fichier optionnel : chiasmes_spec.txt (meme format, colle depuis une autre IA)
+    try:
+        spec += '
+==
+' + open('chiasmes_spec.txt', encoding='utf8').read()
+    except FileNotFoundError:
+        pass
+    for blk in spec.split('=='):
+        if not blk.strip():
+            continue
         c, e = build(blk)
         (new.append(c) if c else errs.append(e))
     ids = {c['id'] for c in new}
