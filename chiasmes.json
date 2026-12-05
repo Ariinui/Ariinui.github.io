@@ -3256,5 +3256,53 @@
       13,
       14
     ]
+  },
+  {
+    "id": "jacob1_17-19c",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      17,
+      18,
+      19
+    ],
+    "verse_suffix_end": "c",
+    "pattern": "ABCDDCBA",
+    "source": "Wooten, Text Reformatted, p. 89–90. BYU Studies, Index of Chiasmus: Book of Mormon.",
+    "lines": [
+      [
+        "A",
+        "Jacob transmet ces paroles au peuple tandis qu’il l’instruit dans le temple (v. 17)."
+      ],
+      [
+        "B",
+        "Il a d’abord obtenu sa mission du Seigneur (v. 17)."
+      ],
+      [
+        "C",
+        "Jacob et son frère Joseph ont été consacrés prêtres et instructeurs de ce peuple par la main de Néphi (v. 18)."
+      ],
+      [
+        "D",
+        "Ils magnifient leur ministère pour le Seigneur (v. 19)."
+      ],
+      [
+        "D′",
+        "Ils assument la responsabilité des péchés du peuple si, par manque de diligence, ils ne lui enseignent pas la parole de Dieu (v. 19)."
+      ],
+      [
+        "C′",
+        "Ils doivent enseigner la parole de Dieu en toute diligence (v. 19)."
+      ],
+      [
+        "B′",
+        "Ils travaillent de toutes leurs forces pour accomplir cette responsabilité (v. 19)."
+      ],
+      [
+        "A′",
+        "Ils agissent afin que le sang du peuple ne vienne pas sur leurs vêtements et qu’ils soient trouvés sans tache au dernier jour (v. 19)."
+      ]
+    ],
+    "note": "BYU Studies confirme Jacob 1:17–19c, le motif ABCDDCBA et la référence abrégée Wooten, TR, p. 89–90. TR est développé dans l’index comme Text Reformatted, mais les autres renseignements bibliographiques ne sont pas fournis. Les huit unités françaises constituent une reconstruction explicative et non une transcription vérifiée du découpage original de Wooten."
   }
 ]
