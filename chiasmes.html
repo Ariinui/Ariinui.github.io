@@ -89,7 +89,7 @@
     const verses = Array.isArray(item.verses) ? item.verses : [];
     if (!verses.length) return "";
     const first = verses[0], last = verses[verses.length - 1];
-    return first === last ? String(first) : first + "–" + last;
+    const startSuffix = item.verse_suffix_start || "";\n    const endSuffix = item.verse_suffix_end || "";\n    if (item.end_chapter) return String(first) + startSuffix + "–" + item.end_chapter + ":" + item.end_verse + endSuffix;\n    return first === last ? String(first) + startSuffix : String(first) + startSuffix + "–" + last + endSuffix;
   }
   function reference(item){
     const name = BOOKS[Number(item.book_idx)] || "Livre";
@@ -129,7 +129,7 @@
       titleRow.appendChild(make("h2","",reference(item)));
       titleRow.appendChild(make("span","chi-pattern",item.pattern || "Structure non précisée"));
       head.appendChild(titleRow);
-      const meta = make("div","chi-meta","Livre " + item.book_idx + " · Chapitre " + item.chapter + " · " + (Array.isArray(item.lines) ? item.lines.length : 0) + " segments");
+      const hasLines = Array.isArray(item.lines) && item.lines.length > 0;\n      const meta = make("div","chi-meta", hasLines ? ("Livre " + item.book_idx + " · Chapitre " + item.chapter + " · " + item.lines.length + " segments") : "Référence bibliographique · découpage détaillé non fourni par l’index");
       head.appendChild(meta);
       card.appendChild(head);
 
