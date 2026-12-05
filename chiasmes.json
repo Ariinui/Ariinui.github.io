@@ -917,9 +917,26 @@
     ],
     "verse_suffix_start": "b",
     "pattern": "ABBA",
-    "source": "BYU Studies, Index of Chiasmus — Parry BMT 117-118; ABBA.",
-    "lines": [],
-    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+    "source": "BYU Studies, Index of Chiasmus — Parry, BMT, p. 117-118, motif ABBA. Découpage français ci-dessous : reconstruction explicative, non transcription diplomatique de Parry.",
+    "lines": [
+      [
+        "A",
+        "« Lamanites » — première désignation du groupe."
+      ],
+      [
+        "B",
+        "« ceux qui cherchent à détruire le peuple de Néphi » — définition du premier groupe par son hostilité."
+      ],
+      [
+        "B′",
+        "« ceux qui sont amicaux envers Néphi » — définition opposée du second groupe."
+      ],
+      [
+        "A′",
+        "« Néphites, ou peuple de Néphi » — seconde désignation du groupe."
+      ]
+    ],
+    "detail_status": "Le motif ABBA et la référence Parry BMT, p. 117-118, sont répertoriés par BYU Studies. Le découpage français en quatre unités est une reconstruction explicative à partir du texte de Jacob 1:14b ; il ne doit pas être présenté comme une transcription vérifiée de la mise en page originale de Parry."
   },
   {
     "id": "jacob1_17-19c_wootentr8990abcddcba",
