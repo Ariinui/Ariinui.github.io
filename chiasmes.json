@@ -702,6 +702,65 @@
   ]
  },
  {
+  "id": "2ne25_24-27_newton",
+  "book_idx": 2,
+  "chapter": 25,
+  "verses": [
+   24,
+   25,
+   26,
+   27
+  ],
+  "pattern": "ABCDEEDCBA",
+  "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 96–97.",
+  "pivots": [
+   4,
+   5
+  ],
+  "lines": [
+   [
+    "A",
+    "Les disciples de Néphi gardent la loi de Moïse."
+   ],
+   [
+    "B",
+    "Ils attendent avec constance le Christ jusqu’à ce que la loi soit accomplie."
+   ],
+   [
+    "C",
+    "La loi a été donnée dans un but précis."
+   ],
+   [
+    "D",
+    "La loi est devenue morte pour eux."
+   ],
+   [
+    "E",
+    "Ils sont rendus vivants dans le Christ à cause de leur foi."
+   ],
+   [
+    "E′",
+    "Ils parlent du Christ, se réjouissent en lui, le prêchent et prophétisent de lui."
+   ],
+   [
+    "D′",
+    "Leurs enfants doivent comprendre la mort de la loi."
+   ],
+   [
+    "C′",
+    "Leurs enfants doivent connaître le but pour lequel la loi a été donnée."
+   ],
+   [
+    "B′",
+    "La loi doit être accomplie dans le Christ."
+   ],
+   [
+    "A′",
+    "Le moment viendra où la loi devra être abolie."
+   ]
+  ]
+ },
+ {
   "id": "jacob4_9",
   "book_idx": 3,
   "chapter": 4,
