@@ -89,7 +89,10 @@
     const verses = Array.isArray(item.verses) ? item.verses : [];
     if (!verses.length) return "";
     const first = verses[0], last = verses[verses.length - 1];
-    const startSuffix = item.verse_suffix_start || "";\n    const endSuffix = item.verse_suffix_end || "";\n    if (item.end_chapter) return String(first) + startSuffix + "–" + item.end_chapter + ":" + item.end_verse + endSuffix;\n    return first === last ? String(first) + startSuffix : String(first) + startSuffix + "–" + last + endSuffix;
+    const startSuffix = item.verse_suffix_start || "";
+    const endSuffix = item.verse_suffix_end || "";
+    if (item.end_chapter) return String(first) + startSuffix + "–" + item.end_chapter + ":" + item.end_verse + endSuffix;
+    return first === last ? String(first) + startSuffix : String(first) + startSuffix + "–" + last + endSuffix;
   }
   function reference(item){
     const name = BOOKS[Number(item.book_idx)] || "Livre";
@@ -129,7 +132,8 @@
       titleRow.appendChild(make("h2","",reference(item)));
       titleRow.appendChild(make("span","chi-pattern",item.pattern || "Structure non précisée"));
       head.appendChild(titleRow);
-      const hasLines = Array.isArray(item.lines) && item.lines.length > 0;\n      const meta = make("div","chi-meta", hasLines ? ("Livre " + item.book_idx + " · Chapitre " + item.chapter + " · " + item.lines.length + " segments") : "Référence bibliographique · découpage détaillé non fourni par l’index");
+      const hasLines = Array.isArray(item.lines) && item.lines.length > 0;
+      const meta = make("div","chi-meta", hasLines ? ("Livre " + item.book_idx + " · Chapitre " + item.chapter + " · " + item.lines.length + " segments") : "Référence bibliographique · découpage détaillé non fourni par l’index");
       head.appendChild(meta);
       card.appendChild(head);
 
@@ -141,7 +145,7 @@
         li.appendChild(make("span","",escapeText(line[1])));
         list.appendChild(li);
       });
-      card.appendChild(list);
+      if (hasLines) card.appendChild(list);
 
       const foot = make("footer","chi-card-foot");
       foot.appendChild(make("div","chi-source","Source enregistrée : " + (item.source || "non précisée")));
