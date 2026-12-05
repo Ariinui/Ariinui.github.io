@@ -813,6 +813,54 @@
   "note": "Le motif ABCDDCBA et la référence à Wyatt sont signalés dans l’index bibliographique de BYU Studies. Les huit formulations françaises sont une répartition explicative de lecture établie à partir du texte officiel ; elles ne prétendent pas reproduire les intitulés exacts de Wyatt."
  },
  {
+  "id": "jacob1_9-12",
+  "book_idx": 3,
+  "chapter": 1,
+  "verses": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "pattern": "ABCDDCBA",
+  "source": "Wooten, TR, p. 89; Wyatt, 1 Nephi–Alma, p. 136. Références répertoriées dans l’index bibliographique de BYU Studies.",
+  "lines": [
+   [
+    "A",
+    "Néphi commençait à être vieux."
+   ],
+   [
+    "B",
+    "Il vit qu’il allait bientôt mourir."
+   ],
+   [
+    "C",
+    "Il oignit un homme pour qu’il fût roi et gouverneur de son peuple."
+   ],
+   [
+    "D",
+    "Le peuple avait aimé extrêmement Néphi."
+   ],
+   [
+    "D'",
+    "Il avait été un grand protecteur pour lui et avait manié l’épée de Laban pour le défendre."
+   ],
+   [
+    "C'",
+    "Il avait travaillé toute sa vie au bien-être du peuple."
+   ],
+   [
+    "B'",
+    "Le peuple désirait garder le souvenir de son nom et appelait ses successeurs deuxième Néphi, troisième Néphi, et ainsi de suite."
+   ],
+   [
+    "A'",
+    "Et il arriva que Néphi mourut."
+   ]
+  ],
+  "note": "L’index bibliographique de BYU Studies répertorie Jacob 1:9–12 sous le motif ABCDDCBA, avec deux références : Wooten, TR, p. 89, et Wyatt, 1 Nephi–Alma, p. 136. Le tableau français est une reconstruction explicative à partir du texte officiel ; il ne reproduit pas le découpage original des auteurs."
+ },
+ {
   "id": "jacob1_11",
   "book_idx": 3,
   "chapter": 1,
