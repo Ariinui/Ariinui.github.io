@@ -155,6 +155,87 @@
   ]
  },
  {
+  "id": "1ne3_3-12",
+  "book_idx": 1,
+  "chapter": 3,
+  "verses": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "pattern": "ABCDEFGGFEDCBA",
+  "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 89–90.",
+  "pivots": [
+   6,
+   7
+  ],
+  "lines": [
+   [
+    "A",
+    "Laban détient les annales des Juifs et la généalogie des ancêtres de Léhi, gravées sur les plaques d’airain."
+   ],
+   [
+    "B",
+    "Léhi commande à ses fils d’aller à la maison de Laban chercher les annales."
+   ],
+   [
+    "C",
+    "Les frères murmurent contre cette tâche difficile."
+   ],
+   [
+    "D",
+    "Néphi est favorisé par le Seigneur parce qu’il n’a pas murmuré."
+   ],
+   [
+    "E",
+    "Néphi répond à son père."
+   ],
+   [
+    "F",
+    "Il promet de faire ce que le Seigneur a commandé."
+   ],
+   [
+    "G",
+    "Il affirme que le Seigneur donne des commandements aux enfants des hommes."
+   ],
+   [
+    "G′",
+    "Il affirme que le Seigneur prépare une voie pour qu’ils puissent accomplir ce qu’il commande."
+   ],
+   [
+    "F′",
+    "La voie préparée permet d’accomplir la tâche confiée."
+   ],
+   [
+    "E′",
+    "Léhi entend les paroles de Néphi et se réjouit."
+   ],
+   [
+    "D′",
+    "Néphi et ses frères entreprennent le voyage vers Jérusalem."
+   ],
+   [
+    "C′",
+    "Les frères se concertent entre eux."
+   ],
+   [
+    "B′",
+    "Laman entre dans la maison de Laban pour lui demander les annales."
+   ],
+   [
+    "A′",
+    "Laman demande à Laban les annales gravées sur les plaques d’airain, qui contiennent la généalogie du père de Néphi."
+   ]
+  ]
+ },
+ {
   "id": "1ne4_33-35",
   "book_idx": 1,
   "chapter": 4,
