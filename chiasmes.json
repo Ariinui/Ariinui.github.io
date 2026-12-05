@@ -761,6 +761,42 @@
   ]
  },
  {
+  "id": "jacob1_11",
+  "book_idx": 3,
+  "chapter": 1,
+  "verses": [
+   11
+  ],
+  "pattern": "ABCCBA",
+  "source": "Donald W. Parry, The Book of Mormon Text Reformatted according to Parallelistic Patterns (Provo, UT: FARMS, 1992), p. 117. Structure également répertoriée par Fisher, Chiasms.",
+  "lines": [
+   [
+    "A",
+    "Le peuple désirait garder le souvenir du nom de Néphi."
+   ],
+   [
+    "B",
+    "Quiconque régnait à sa place."
+   ],
+   [
+    "C",
+    "Était appelé par le peuple deuxième Néphi, troisième Néphi…"
+   ],
+   [
+    "C'",
+    "Et ainsi de suite, selon le règne des différents rois."
+   ],
+   [
+    "B'",
+    "C’est ainsi qu’ils étaient appelés par le peuple."
+   ],
+   [
+    "A'",
+    "Quel que fût leur nom."
+   ]
+  ]
+ },
+ {
   "id": "jacob4_9",
   "book_idx": 3,
   "chapter": 4,
