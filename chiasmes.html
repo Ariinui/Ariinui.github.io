@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Bibliothèque de structures chiastiques du Livre de Mormon en français, avec références et liens vers les passages.">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>Chiasmes du Livre de Mormon</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .chi-page{max-width:980px;margin:0 auto;padding:24px 16px 56px;color:var(--text,#1c1e21)}
+    .chi-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    .chi-back{color:var(--accent,#1b4d89);text-decoration:none;font-weight:650}
+    .chi-hero{padding:24px;border:1px solid var(--border,#e2e5ea);border-radius:18px;background:var(--surface,#fff);margin-bottom:18px}
+    .chi-hero h1{font-size:clamp(1.65rem,4vw,2.3rem);line-height:1.15;margin:0 0 10px}
+    .chi-hero p{color:var(--text-muted,#5b6270);line-height:1.6;margin:0}
+    .chi-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(150px,1fr);gap:10px;margin:18px 0}
+    .chi-controls input,.chi-controls select{width:100%;min-height:46px;border:1px solid var(--border,#e2e5ea);border-radius:12px;padding:10px 13px;background:var(--surface,#fff);color:var(--text,#1c1e21);font:inherit}
+    .chi-count{color:var(--text-muted,#5b6270);font-size:.92rem;margin:10px 2px 14px}
+    .chi-card{border:1px solid var(--border,#e2e5ea);border-radius:16px;background:var(--surface,#fff);margin:14px 0;overflow:hidden}
+    .chi-card-head{padding:17px 18px 13px;border-bottom:1px solid var(--border,#e2e5ea)}
+    .chi-card-title{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .chi-card h2{font-size:1.12rem;margin:0}
+    .chi-meta{color:var(--text-muted,#5b6270);font-size:.88rem;margin-top:6px}
+    .chi-pattern{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85rem;letter-spacing:.035em;padding:6px 9px;border-radius:8px;background:var(--hover-bg,#eef1f5);overflow-wrap:anywhere}
+    .chi-lines{list-style:none;margin:0;padding:10px 14px 14px}
+    .chi-line{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;padding:9px 7px;border-radius:9px;line-height:1.5}
+    .chi-line+.chi-line{border-top:1px solid color-mix(in srgb,var(--border,#e2e5ea) 65%,transparent)}
+    .chi-label{font-weight:750;color:var(--accent,#1b4d89);font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    .chi-line.is-pivot{background:color-mix(in srgb,#d4a017 13%,var(--surface,#fff));}
+    .chi-line.is-pivot .chi-label{color:#9a6a00}
+    .chi-card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px 16px;border-top:1px solid var(--border,#e2e5ea)}
+    .chi-source{font-size:.85rem;color:var(--text-muted,#5b6270);line-height:1.45;max-width:680px}
+    .chi-link{display:inline-block;color:var(--accent,#1b4d89);font-weight:650;text-decoration:none}
+    .chi-note{padding:14px 16px;border-left:3px solid var(--accent,#1b4d89);background:var(--hover-bg,#eef1f5);border-radius:0 10px 10px 0;color:var(--text-muted,#5b6270);font-size:.9rem;line-height:1.55;margin:18px 0}
+    .chi-state{padding:24px;text-align:center;color:var(--text-muted,#5b6270);border:1px dashed var(--border,#e2e5ea);border-radius:14px}
+    @media(max-width:620px){.chi-controls{grid-template-columns:1fr}.chi-hero{padding:19px}.chi-line{grid-template-columns:32px minmax(0,1fr);gap:7px;padding:8px 3px}.chi-pattern{max-width:100%}}
+  </style>
+</head>
+<body>
+  <main class="chi-page">
+    <nav class="chi-top" aria-label="Navigation">
+      <a class="chi-back" href="index.html">← Retour à la bibliothèque</a>
+    </nav>
+    <header class="chi-hero">
+      <h1>Les chiasmes du Livre de Mormon</h1>
+      <p>Une bibliothèque de structures chiastiques en français. Explore les correspondances, consulte les références proposées et ouvre directement les passages dans le texte du Livre de Mormon.</p>
+    </header>
+
+    <section class="chi-controls" aria-label="Recherche et filtres">
+      <input id="chi-search" type="search" placeholder="Rechercher une référence, un mot, une source…" autocomplete="off" aria-label="Rechercher dans les chiasmes">
+      <select id="chi-book" aria-label="Filtrer par livre">
+        <option value="">Tous les livres</option>
+      </select>
+    </section>
+    <p id="chi-count" class="chi-count" aria-live="polite">Chargement des chiasmes…</p>
+    <div id="chi-results" aria-live="polite"><div class="chi-state">Chargement de la bibliothèque…</div></div>
+    <p class="chi-note"><strong>Précaution de lecture :</strong> une structure chiastique recensée dans cette bibliothèque est une proposition d’analyse littéraire, pas automatiquement une démonstration définitive. La source indiquée est celle enregistrée dans la base existante. Vérifie toujours les correspondances dans le texte et consulte la publication citée avant de présenter une structure comme établie. Les pivots ne sont mis en évidence que lorsqu’ils sont explicitement enregistrés dans les données.</p>
+  </main>
+
+<script>
+(function(){
+  "use strict";
+  const BOOKS = ["","1 Néphi","2 Néphi","Jacob","Énos","Jarom","Omni","Paroles de Mormon","Mosiah","Alma","Hélaman","3 Néphi","4 Néphi","Mormon","Éther","Moroni"];
+  const search = document.getElementById("chi-search");
+  const bookFilter = document.getElementById("chi-book");
+  const results = document.getElementById("chi-results");
+  const count = document.getElementById("chi-count");
+  let entries = [];
+
+  BOOKS.slice(1).forEach((name, i) => {
+    const option = document.createElement("option");
+    option.value = String(i + 1);
+    option.textContent = name;
+    bookFilter.appendChild(option);
+  });
+
+  function escapeText(value){ return String(value == null ? "" : value); }
+  function verseRange(item){
+    const verses = Array.isArray(item.verses) ? item.verses : [];
+    if (!verses.length) return "";
+    const first = verses[0], last = verses[verses.length - 1];
+    return first === last ? String(first) : first + "–" + last;
+  }
+  function reference(item){
+    const name = BOOKS[Number(item.book_idx)] || "Livre";
+    return name + " " + item.chapter + ":" + verseRange(item);
+  }
+  function make(tag, cls, value){
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (value !== undefined) node.textContent = value;
+    return node;
+  }
+  function passageUrl(item){
+    const first = Array.isArray(item.verses) && item.verses.length ? item.verses[0] : 1;
+    return "chapters-fr/chapter_" + item.book_idx + "_" + item.chapter + ".html#v" + first;
+  }
+  function render(){
+    const q = search.value.trim().toLocaleLowerCase("fr");
+    const selectedBook = bookFilter.value;
+    const filtered = entries.filter(item => {
+      if (selectedBook && String(item.book_idx) !== selectedBook) return false;
+      const haystack = [
+        reference(item), item.pattern, item.source,
+        ...(Array.isArray(item.lines) ? item.lines.flatMap(line => line) : [])
+      ].join(" ").toLocaleLowerCase("fr");
+      return !q || haystack.includes(q);
+    });
+    count.textContent = filtered.length + " chiasme" + (filtered.length > 1 ? "s" : "") + " affiché" + (filtered.length > 1 ? "s" : "") + " sur " + entries.length + ".";
+    results.replaceChildren();
+    if (!filtered.length){
+      results.appendChild(make("div","chi-state","Aucun résultat. Essaie un autre mot ou un autre livre."));
+      return;
+    }
+    filtered.forEach(item => {
+      const card = make("article","chi-card");
+      const head = make("div","chi-card-head");
+      const titleRow = make("div","chi-card-title");
+      titleRow.appendChild(make("h2","",reference(item)));
+      titleRow.appendChild(make("span","chi-pattern",item.pattern || "Structure non précisée"));
+      head.appendChild(titleRow);
+      const meta = make("div","chi-meta","Livre " + item.book_idx + " · Chapitre " + item.chapter + " · " + (Array.isArray(item.lines) ? item.lines.length : 0) + " segments");
+      head.appendChild(meta);
+      card.appendChild(head);
+
+      const list = make("ol","chi-lines");
+      const pivots = new Set(Array.isArray(item.pivots) ? item.pivots.map(Number) : []);
+      (Array.isArray(item.lines) ? item.lines : []).forEach((line,index) => {
+        const li = make("li","chi-line" + (pivots.has(index) ? " is-pivot" : ""));
+        li.appendChild(make("span","chi-label",escapeText(line[0])));
+        li.appendChild(make("span","",escapeText(line[1])));
+        list.appendChild(li);
+      });
+      card.appendChild(list);
+
+      const foot = make("footer","chi-card-foot");
+      foot.appendChild(make("div","chi-source","Source enregistrée : " + (item.source || "non précisée")));
+      const link = make("a","chi-link","Ouvrir le passage ↗");
+      link.href = passageUrl(item);
+      foot.appendChild(link);
+      card.appendChild(foot);
+      results.appendChild(card);
+    });
+  }
+
+  fetch("chiasmes.json", {cache:"no-cache"})
+    .then(response => { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
+    .then(data => {
+      if (!Array.isArray(data)) throw new Error("Format de données inattendu");
+      entries = data.slice().sort((a,b) => (Number(a.book_idx)-Number(b.book_idx)) || (Number(a.chapter)-Number(b.chapter)) || ((a.verses||[])[0]-(b.verses||[])[0]));
+      render();
+    })
+    .catch(error => {
+      count.textContent = "La bibliothèque n’a pas pu être chargée.";
+      results.replaceChildren(make("div","chi-state","Impossible de lire chiasmes.json. Vérifie que ce fichier se trouve à la racine du site. Détail : " + error.message));
+    });
+
+  search.addEventListener("input",render);
+  bookFilter.addEventListener("change",render);
+})();
+</script>
+</body>
+</html>
