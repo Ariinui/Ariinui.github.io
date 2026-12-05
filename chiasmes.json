@@ -1,1669 +1,3243 @@
 [
- {
-  "id": "1ne1_1-3",
-  "book_idx": 1,
-  "chapter": 1,
-  "verses": [
-   1,
-   2,
-   3
-  ],
-  "pattern": "ABCDEFEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Moi, Néphi, étant né de bons parents, je fus, pour cette raison, instruit quelque peu dans toute la science de mon père ; et ayant vu beaucoup d’afflictions au cours de ma vie, ayant néanmoins reçu de grandes faveurs du Seigneur toute ma vie, oui, ayant eu une grande connaissance de la bonté et des mystères de Dieu, pour ces raisons,"
-   ],
-   [
-    "B",
-    "je fais les annales des actes de ma vie."
-   ],
-   [
-    "C",
-    "Oui, je fais"
-   ],
-   [
-    "D",
-    "des annales,"
-   ],
-   [
-    "E",
-    "dans la langue de mon père,"
-   ],
-   [
-    "F",
-    "consistant en la science des Juifs"
-   ],
-   [
-    "E'",
-    "et la langue des Égyptiens."
-   ],
-   [
-    "D'",
-    "Et je sais que les annales"
-   ],
-   [
-    "C'",
-    "que je fais sont vraies,"
-   ],
-   [
-    "B'",
-    "et je les fais de ma propre main,"
-   ],
-   [
-    "A'",
-    "et je les fais selon ma connaissance."
-   ]
-  ]
- },
- {
-  "id": "1ne1_16",
-  "book_idx": 1,
-  "chapter": 1,
-  "verses": [
-   16
-  ],
-  "pattern": "ABCDDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et maintenant, moi, Néphi, je ne fais pas un récit complet"
-   ],
-   [
-    "B",
-    "des choses que mon père a écrites,"
-   ],
-   [
-    "C",
-    "car il a écrit beaucoup de choses"
-   ],
-   [
-    "D",
-    "qu’il a vues dans des visions"
-   ],
-   [
-    "D'",
-    "et dans des songes ;"
-   ],
-   [
-    "C'",
-    "et il a aussi écrit beaucoup de choses"
-   ],
-   [
-    "B'",
-    "qu’il a prophétisées et dites à ses enfants,"
-   ],
-   [
-    "A'",
-    "dont je ne ferai pas le récit complet."
-   ]
-  ]
- },
- {
-  "id": "1ne2_4-5",
-  "book_idx": 1,
-  "chapter": 2,
-  "verses": [
-   4,
-   5
-  ],
-  "pattern": "ABCCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et il arriva qu’il partit dans le désert. Et il quitta sa maison, et le pays de son héritage, et son or, et son argent, et ses choses précieuses, et ne prit rien d’autre avec lui que sa famille, et des provisions, et des tentes,"
-   ],
-   [
-    "B",
-    "et partit dans le désert."
-   ],
-   [
-    "C",
-    "Et il descendit jusqu’aux régions frontières"
-   ],
-   [
-    "Ca",
-    "près du rivage de la mer Rouge ;"
-   ],
-   [
-    "Cb",
-    "et il voyagea dans le désert"
-   ],
-   [
-    "C'",
-    "dans les régions frontières"
-   ],
-   [
-    "Ca'",
-    "qui sont plus proches de la mer Rouge ;"
-   ],
-   [
-    "Cb'",
-    "et il voyagea"
-   ],
-   [
-    "B'",
-    "dans le désert"
-   ],
-   [
-    "A'",
-    "avec sa famille, qui se composait de ma mère, Sariah, et de mes frères aînés, qui étaient Laman, Lémuel et Sam."
-   ]
-  ]
- },
- {
-  "id": "1ne3_3-12",
-  "book_idx": 1,
-  "chapter": 3,
-  "verses": [
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12
-  ],
-  "pattern": "ABCDEFGGFEDCBA",
-  "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 89–90.",
-  "pivots": [
-   6,
-   7
-  ],
-  "lines": [
-   [
-    "A",
-    "Laban détient les annales des Juifs et la généalogie des ancêtres de Léhi, gravées sur les plaques d’airain."
-   ],
-   [
-    "B",
-    "Léhi commande à ses fils d’aller à la maison de Laban chercher les annales."
-   ],
-   [
-    "C",
-    "Les frères murmurent contre cette tâche difficile."
-   ],
-   [
-    "D",
-    "Néphi est favorisé par le Seigneur parce qu’il n’a pas murmuré."
-   ],
-   [
-    "E",
-    "Néphi répond à son père."
-   ],
-   [
-    "F",
-    "Il promet de faire ce que le Seigneur a commandé."
-   ],
-   [
-    "G",
-    "Il affirme que le Seigneur donne des commandements aux enfants des hommes."
-   ],
-   [
-    "G′",
-    "Il affirme que le Seigneur prépare une voie pour qu’ils puissent accomplir ce qu’il commande."
-   ],
-   [
-    "F′",
-    "La voie préparée permet d’accomplir la tâche confiée."
-   ],
-   [
-    "E′",
-    "Léhi entend les paroles de Néphi et se réjouit."
-   ],
-   [
-    "D′",
-    "Néphi et ses frères entreprennent le voyage vers Jérusalem."
-   ],
-   [
-    "C′",
-    "Les frères se concertent entre eux."
-   ],
-   [
-    "B′",
-    "Laman entre dans la maison de Laban pour lui demander les annales."
-   ],
-   [
-    "A′",
-    "Laman demande à Laban les annales gravées sur les plaques d’airain, qui contiennent la généalogie du père de Néphi."
-   ]
-  ]
- },
- {
-  "id": "1ne4_33-35",
-  "book_idx": 1,
-  "chapter": 4,
-  "verses": [
-   33,
-   34,
-   35
-  ],
-  "pattern": "ABCDEFFEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et je lui dis, oui, avec serment,"
-   ],
-   [
-    "B",
-    "qu’il n’avait rien à craindre,"
-   ],
-   [
-    "C",
-    "qu’il serait un homme libre comme nous,"
-   ],
-   [
-    "D",
-    "s’il descendait dans le désert avec nous."
-   ],
-   [
-    "E",
-    "Et je lui parlai aussi, disant : Assurément, le Seigneur nous a commandé"
-   ],
-   [
-    "F",
-    "de faire cette chose ;"
-   ],
-   [
-    "F'",
-    "et ne devons-nous pas être diligents"
-   ],
-   [
-    "E'",
-    "à garder les commandements du Seigneur ?"
-   ],
-   [
-    "D'",
-    "C’est pourquoi, si tu descends dans le désert vers mon père,"
-   ],
-   [
-    "C'",
-    "tu auras une place parmi nous."
-   ],
-   [
-    "B'",
-    "Et il arriva que Zoram prit courage"
-   ],
-   [
-    "A'",
-    "en entendant les paroles que je disais. Or, Zoram était le nom du serviteur ; et il promit qu’il descendrait dans le désert vers notre père. Oui, et il nous fit aussi le serment qu’il demeurerait dorénavant avec nous."
-   ]
-  ]
- },
- {
-  "id": "1ne13_26",
-  "book_idx": 1,
-  "chapter": 13,
-  "verses": [
-   26
-  ],
-  "pattern": "ABBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et une fois qu’elles sont sorties des Juifs vers les Gentils par la main des douze apôtres de l’Agneau, tu vois la formation de cette grande et abominable Église, qui est la plus abominable par-dessus toutes les autres Églises ; car voici, elle a ôté de l’Évangile de l’Agneau"
-   ],
-   [
-    "B",
-    "beaucoup de parties qui sont claires et extrêmement précieuses ;"
-   ],
-   [
-    "B'",
-    "et il y a aussi beaucoup d’alliances du Seigneur"
-   ],
-   [
-    "A'",
-    "qu’elle a ôtées."
-   ]
-  ]
- },
- {
-  "id": "1ne15_9-11",
-  "book_idx": 1,
-  "chapter": 15,
-  "verses": [
-   9,
-   10,
-   11
-  ],
-  "pattern": "ABCDEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et ils me dirent : Non, car le Seigneur ne nous révèle rien de la sorte."
-   ],
-   [
-    "B",
-    "Voici, je leur dis : Comment se fait-il que vous ne gardiez pas les commandements du Seigneur ?"
-   ],
-   [
-    "C",
-    "Comment se fait-il que vous vouliez périr"
-   ],
-   [
-    "D",
-    "à cause de l’endurcissement de votre cœur ?"
-   ],
-   [
-    "E",
-    "Ne vous souvenez-vous pas des choses que le Seigneur a dites :"
-   ],
-   [
-    "D'",
-    "Si vous ne vous endurcissez pas le cœur"
-   ],
-   [
-    "C'",
-    "et me demandez avec foi, croyant que vous recevrez,"
-   ],
-   [
-    "B'",
-    "étant diligents à garder mes commandements,"
-   ],
-   [
-    "A'",
-    "assurément ces choses vous seront révélées ?"
-   ]
-  ]
- },
- {
-  "id": "1ne17_36-39",
-  "book_idx": 1,
-  "chapter": 17,
-  "verses": [
-   36,
-   37,
-   38,
-   39
-  ],
-  "pattern": "ABBBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Voici, le Seigneur a créé la terre afin qu’elle soit habitée ; et il a créé ses enfants afin qu’ils la possèdent."
-   ],
-   [
-    "B",
-    "Et il suscite"
-   ],
-   [
-    "Ba",
-    "une juste nation"
-   ],
-   [
-    "Bc",
-    "et détruit"
-   ],
-   [
-    "Bd",
-    "les nations"
-   ],
-   [
-    "Be",
-    "des méchants."
-   ],
-   [
-    "B'",
-    "Et il emmène"
-   ],
-   [
-    "Be'",
-    "les justes"
-   ],
-   [
-    "Bd'",
-    "dans des pays précieux,"
-   ],
-   [
-    "Bc'",
-    "et les méchants, il les détruit,"
-   ],
-   [
-    "B'",
-    "et il maudit le pays pour eux par leur faute."
-   ],
-   [
-    "A'",
-    "Il règne là-haut dans les cieux, car c’est son trône, et cette terre est son marchepied ."
-   ]
-  ]
- },
- {
-  "id": "1ne19_8-10",
-  "book_idx": 1,
-  "chapter": 19,
-  "verses": [
-   8,
-   9,
-   10
-  ],
-  "pattern": "ABCDEEDCBA",
-  "source": "Wyatt, 1 Néphi-Alma, 59",
-  "lines": [
-   [
-    "A",
-    "Et voici, il vient, selon les paroles de l’ange, six cents ans après le moment où mon père quitta Jérusalem."
-   ],
-   [
-    "B",
-    "Et le monde, à cause de son iniquité, le jugera comme n’étant que néant ;"
-   ],
-   [
-    "C",
-    "c’est pourquoi, ils le flagellent, et il le souffre ; et ils le frappent, et il le souffre. Oui, ils crachent sur lui, et il le souffre,"
-   ],
-   [
-    "D",
-    "à cause de sa bonté aimante et de sa longanimité envers les enfants des hommes."
-   ],
-   [
-    "E",
-    "Et le Dieu de nos pères qui furent emmenés hors d’Égypte, hors de servitude, et furent aussi préservés dans le désert par lui,"
-   ],
-   [
-    "E'",
-    "oui, le Dieu d’Abraham, et le Dieu d’Isaac, et le Dieu de Jacob,"
-   ],
-   [
-    "D'",
-    "se livre en tant qu’homme, selon les paroles de l’ange, entre les mains de méchants,"
-   ],
-   [
-    "C'",
-    "pour être élevé, selon les paroles de Zénock, et pour être crucifié, selon les paroles de Néum,"
-   ],
-   [
-    "B'",
-    "et pour être enseveli dans un sépulcre, selon les paroles de Zénos à propos des trois jours de ténèbres,"
-   ],
-   [
-    "A'",
-    "lesquels seraient un signe de sa mort donné à ceux qui habiteraient les îles de la mer, donné plus spécialement à ceux qui sont de la maison d’Israël ."
-   ]
-  ]
- },
- {
-  "id": "1ne21_1",
-  "book_idx": 1,
-  "chapter": 21,
-  "verses": [
-   1
-  ],
-  "pattern": "ABCDBCA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et encore : Écoutez, ô maison d’Israël,"
-   ],
-   [
-    "B",
-    "vous tous qui êtes coupés"
-   ],
-   [
-    "C",
-    "et chassés au dehors"
-   ],
-   [
-    "D",
-    "à cause de la méchanceté des pasteurs de mon peuple ; oui,"
-   ],
-   [
-    "B'",
-    "vous tous qui êtes coupés,"
-   ],
-   [
-    "C'",
-    "qui êtes dispersés au dehors,"
-   ],
-   [
-    "A'",
-    "qui êtes de mon peuple, ô maison d’Israël. Iles, écoutez-moi ! Peuples lointains, soyez attentifs ! Le Seigneur m’a appelé dès ma naissance, il m’a nommé dès ma sortie des entrailles maternelles."
-   ]
-  ]
- },
- {
-  "id": "1ne22_26",
-  "book_idx": 1,
-  "chapter": 22,
-  "verses": [
-   26
-  ],
-  "pattern": "ABCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et à cause de la justice de son peuple,"
-   ],
-   [
-    "B",
-    "Satan n’a pas de pouvoir ;"
-   ],
-   [
-    "C",
-    "c’est pourquoi, il ne peut être délié pendant de nombreuses années ;"
-   ],
-   [
-    "B'",
-    "car il n’a pas de pouvoir sur le cœur du peuple,"
-   ],
-   [
-    "A'",
-    "car celui-ci demeure dans la justice, et le Saint d’Israël règne ."
-   ]
-  ]
- },
- {
-  "id": "2ne1_5-7",
-  "book_idx": 2,
-  "chapter": 1,
-  "verses": [
-   5,
-   6,
-   7
-  ],
-  "pattern": "ACDEDCBA",
-  "source": "Book of Mormon Central, KnoWhy #349",
-  "lines": [
-   [
-    "A",
-    "Mais, dit-il, malgré nos afflictions,"
-   ],
-   [
-    "B1",
-    "nous avons obtenu une terre de promission,"
-   ],
-   [
-    "B2",
-    "une terre qui est préférable à toutes les autres terres,"
-   ],
-   [
-    "B3",
-    "une terre dont le Seigneur Dieu a fait alliance avec moi qu’elle serait"
-   ],
-   [
-    "B4",
-    "une terre pour l’héritage de ma postérité."
-   ],
-   [
-    "C",
-    "Oui, le Seigneur m’a donné, par alliance, cette terre à jamais, à moi et à mes enfants,"
-   ],
-   [
-    "D",
-    "et aussi à tous ceux qui seront emmenés d’autres pays par la main du Seigneur."
-   ],
-   [
-    "E",
-    "C’est pourquoi, moi, Léhi, je prophétise, selon l’inspiration de l’Esprit qui est en moi,"
-   ],
-   [
-    "D'",
-    "que nul ne viendra dans cette terre s’il n’y est amené par la main du Seigneur."
-   ],
-   [
-    "C'",
-    "C’est pourquoi, cette terre est consacrée à ceux qu’il amènera."
-   ],
-   [
-    "B'",
-    "Et s’ils le servent selon les commandements qu’il a donnés, ce sera pour eux une terre de liberté :"
-   ],
-   [
-    "A'",
-    "c’est pourquoi, ils ne seront jamais réduits en captivité ; s’ils le sont, ce sera pour cause d’iniquité ; car si l’iniquité abonde, la terre sera maudite pour eux, mais, pour les justes, elle sera bénie à jamais."
-   ]
-  ]
- },
- {
-  "id": "2ne25_24-27",
-  "book_idx": 2,
-  "chapter": 25,
-  "verses": [
-   24,
-   25,
-   26,
-   27
-  ],
-  "pattern": "ABCCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et en dépit du fait que nous croyons au Christ,"
-   ],
-   [
-    "Aa",
-    "nous gardons la loi de Moïse et attendons avec constance le Christ,"
-   ],
-   [
-    "Ab",
-    "jusqu’à ce que la loi soit accomplie."
-   ],
-   [
-    "Ac",
-    "Car c’est à cette fin que la loi a été donnée ;"
-   ],
-   [
-    "B",
-    "c’est pourquoi, la loi est devenue morte pour nous,"
-   ],
-   [
-    "Ba",
-    "et nous sommes rendus vivants dans le Christ à cause de notre foi ;"
-   ],
-   [
-    "Bb",
-    "cependant, nous gardons la loi à cause des commandements."
-   ],
-   [
-    "C",
-    "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ,"
-   ],
-   [
-    "C'",
-    "et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
-   ],
-   [
-    "B'",
-    "C’est pourquoi, nous parlons de la loi, afin que nos enfants sachent que la loi est morte ; et que, sachant que la loi est morte,"
-   ],
-   [
-    "Ba'",
-    "ils attendent cette vie qui est dans le Christ"
-   ],
-   [
-    "Ac'",
-    "et sachent à quelle fin la loi a été donnée."
-   ],
-   [
-    "Ab'",
-    "Et que lorsque la loi aura été accomplie"
-   ],
-   [
-    "Aa'",
-    "dans le Christ, ils ne s’endurcissent pas le cœur contre lui"
-   ],
-   [
-    "A'",
-    "lorsque la loi devra être abolie."
-   ]
-  ]
- },
- {
-  "id": "2ne25_24-27_newton",
-  "book_idx": 2,
-  "chapter": 25,
-  "verses": [
-   24,
-   25,
-   26,
-   27
-  ],
-  "pattern": "ABCDEEDCBA",
-  "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 96–97.",
-  "pivots": [
-   4,
-   5
-  ],
-  "lines": [
-   [
-    "A",
-    "Les disciples de Néphi gardent la loi de Moïse."
-   ],
-   [
-    "B",
-    "Ils attendent avec constance le Christ jusqu’à ce que la loi soit accomplie."
-   ],
-   [
-    "C",
-    "La loi a été donnée dans un but précis."
-   ],
-   [
-    "D",
-    "La loi est devenue morte pour eux."
-   ],
-   [
-    "E",
-    "Ils sont rendus vivants dans le Christ à cause de leur foi."
-   ],
-   [
-    "E′",
-    "Ils parlent du Christ, se réjouissent en lui, le prêchent et prophétisent de lui."
-   ],
-   [
-    "D′",
-    "Leurs enfants doivent comprendre la mort de la loi."
-   ],
-   [
-    "C′",
-    "Leurs enfants doivent connaître le but pour lequel la loi a été donnée."
-   ],
-   [
-    "B′",
-    "La loi doit être accomplie dans le Christ."
-   ],
-   [
-    "A′",
-    "Le moment viendra où la loi devra être abolie."
-   ]
-  ]
- },
- {
-  "id": "jacob1_1-8",
-  "book_idx": 3,
-  "chapter": 1,
-  "verses": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
-  ],
-  "pattern": "ABCDDCBA",
-  "source": "Wyatt, 1 Nephi–Alma, p. 136 (référence bibliographique répertoriée par BYU Studies).",
-  "lines": [
-   [
-    "A",
-    "Néphi donne à Jacob un commandement concernant les petites plaques (v. 1)."
-   ],
-   [
-    "B",
-    "Jacob reçoit la charge d’y écrire les choses extrêmement précieuses et de ne toucher que légèrement à l’histoire du peuple (v. 2)."
-   ],
-   [
-    "C",
-    "Les plaques doivent être préservées et transmises de génération en génération (v. 3)."
-   ],
-   [
-    "D",
-    "Les points principaux des prédications sacrées, révélations et prophéties doivent être gravés et traités à cause du Christ et du peuple (v. 4)."
-   ],
-   [
-    "D'",
-    "La foi et le vif désir ont permis que soient manifestées les choses qui arriveraient au peuple (v. 5)."
-   ],
-   [
-    "C'",
-    "Les révélations et l’esprit de prophétie donnent connaissance du Christ et de son royaume (v. 6)."
-   ],
-   [
-    "B'",
-    "Jacob et ses compagnons travaillent diligemment pour persuader le peuple de venir au Christ et de prendre part à la bonté de Dieu (v. 7)."
-   ],
-   [
-    "A'",
-    "Jacob s’engage à accomplir le commandement de Néphi en appelant tous les hommes à croire au Christ et à prendre sur eux sa croix (v. 8)."
-   ]
-  ],
-  "note": "Le motif ABCDDCBA et la référence à Wyatt sont signalés dans l’index bibliographique de BYU Studies. Les huit formulations françaises sont une répartition explicative de lecture établie à partir du texte officiel ; elles ne prétendent pas reproduire les intitulés exacts de Wyatt."
- },
- {
-  "id": "jacob1_9-12",
-  "book_idx": 3,
-  "chapter": 1,
-  "verses": [
-   9,
-   10,
-   11,
-   12
-  ],
-  "pattern": "ABCDDCBA",
-  "source": "Wooten, TR, p. 89; Wyatt, 1 Nephi–Alma, p. 136. Références répertoriées dans l’index bibliographique de BYU Studies.",
-  "lines": [
-   [
-    "A",
-    "Néphi commençait à être vieux."
-   ],
-   [
-    "B",
-    "Il vit qu’il allait bientôt mourir."
-   ],
-   [
-    "C",
-    "Il oignit un homme pour qu’il fût roi et gouverneur de son peuple."
-   ],
-   [
-    "D",
-    "Le peuple avait aimé extrêmement Néphi."
-   ],
-   [
-    "D'",
-    "Il avait été un grand protecteur pour lui et avait manié l’épée de Laban pour le défendre."
-   ],
-   [
-    "C'",
-    "Il avait travaillé toute sa vie au bien-être du peuple."
-   ],
-   [
-    "B'",
-    "Le peuple désirait garder le souvenir de son nom et appelait ses successeurs deuxième Néphi, troisième Néphi, et ainsi de suite."
-   ],
-   [
-    "A'",
-    "Et il arriva que Néphi mourut."
-   ]
-  ],
-  "note": "L’index bibliographique de BYU Studies répertorie Jacob 1:9–12 sous le motif ABCDDCBA, avec deux références : Wooten, TR, p. 89, et Wyatt, 1 Nephi–Alma, p. 136. Le tableau français est une reconstruction explicative à partir du texte officiel ; il ne reproduit pas le découpage original des auteurs."
- },
- {
-  "id": "jacob1_11",
-  "book_idx": 3,
-  "chapter": 1,
-  "verses": [
-   11
-  ],
-  "pattern": "ABCCBA",
-  "source": "Donald W. Parry, The Book of Mormon Text Reformatted according to Parallelistic Patterns (Provo, UT: FARMS, 1992), p. 117. Structure également répertoriée par Fisher, Chiasms.",
-  "lines": [
-   [
-    "A",
-    "Le peuple désirait garder le souvenir du nom de Néphi."
-   ],
-   [
-    "B",
-    "Quiconque régnait à sa place."
-   ],
-   [
-    "C",
-    "Était appelé par le peuple deuxième Néphi, troisième Néphi…"
-   ],
-   [
-    "C'",
-    "Et ainsi de suite, selon le règne des différents rois."
-   ],
-   [
-    "B'",
-    "C’est ainsi qu’ils étaient appelés par le peuple."
-   ],
-   [
-    "A'",
-    "Quel que fût leur nom."
-   ]
-  ]
- },
- {
-  "id": "jacob4_9",
-  "book_idx": 3,
-  "chapter": 4,
-  "verses": [
-   9
-  ],
-  "pattern": "ABBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Car voici, c’est par le pouvoir de sa parole"
-   ],
-   [
-    "B",
-    "que l’homme est venu sur la surface de la terre,"
-   ],
-   [
-    "B'",
-    "laquelle terre a été créée"
-   ],
-   [
-    "A'",
-    "par le pouvoir de sa parole. C’est pourquoi, si Dieu a été capable de parler et que le monde fut, et de parler et que l’homme fut créé, oh alors, pourquoi ne serait-il pas capable de commander, selon sa volonté et son bon plaisir, à la terre ou à l’œuvre de ses mains qui se trouve à sa surface ?"
-   ]
-  ]
- },
- {
-  "id": "mosiah3_1-3",
-  "book_idx": 8,
-  "chapter": 3,
-  "verses": [
-   1,
-   2,
-   3
-  ],
-  "pattern": "ABCDEFEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et en outre, mes frères, je voudrais attirer votre attention, car j’ai encore à vous parler quelque peu ; voici, j’ai des choses à vous dire sur"
-   ],
-   [
-    "B",
-    "ce qui va arriver."
-   ],
-   [
-    "C",
-    "Et les choses que je vais vous dire"
-   ],
-   [
-    "D",
-    "m’ont été révélées par un ange de Dieu."
-   ],
-   [
-    "E",
-    "Et il me dit : Éveille-toi ;"
-   ],
-   [
-    "F",
-    "et je m’éveillai, et voici, il se tenait devant moi."
-   ],
-   [
-    "E'",
-    "Et il me dit : Éveille-toi,"
-   ],
-   [
-    "D'",
-    "et entends les paroles"
-   ],
-   [
-    "C'",
-    "que je vais te dire ;"
-   ],
-   [
-    "B'",
-    "car voici, je suis venu"
-   ],
-   [
-    "A'",
-    "t’annoncer la bonne nouvelle d’une grande joie."
-   ]
-  ]
- },
- {
-  "id": "mosiah3_18-19",
-  "book_idx": 8,
-  "chapter": 3,
-  "verses": [
-   18,
-   19
-  ],
-  "pattern": "ABCDEFFEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Car voici, il juge, et son jugement est juste ; et le tout petit enfant qui meurt dans sa prime enfance ne périt pas ; mais les hommes boivent de la damnation pour leur âme s’ils ne s’humilient,"
-   ],
-   [
-    "B",
-    "et ne deviennent comme des petits enfants,"
-   ],
-   [
-    "C",
-    "et ne croient que le salut a été, et est, et sera, dans et par le sang expiatoire du Christ, le Seigneur Omnipotent."
-   ],
-   [
-    "D",
-    "Car l’homme naturel"
-   ],
-   [
-    "E",
-    "est ennemi de Dieu,"
-   ],
-   [
-    "F",
-    "et l’est depuis la chute d’Adam,"
-   ],
-   [
-    "F'",
-    "et le sera pour toujours et à jamais,"
-   ],
-   [
-    "E'",
-    "à moins qu’il"
-   ],
-   [
-    "D'",
-    "ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel,"
-   ],
-   [
-    "C'",
-    "et ne devienne un saint par l’expiation du Christ, le Seigneur,"
-   ],
-   [
-    "B'",
-    "et ne devienne semblable à un enfant,"
-   ],
-   [
-    "A'",
-    "soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
-   ]
-  ]
- },
- {
-  "id": "mosiah5_10-12",
-  "book_idx": 8,
-  "chapter": 5,
-  "verses": [
-   10,
-   11,
-   12
-  ],
-  "pattern": "ABCDEFFEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et maintenant, il arrivera que quiconque ne prend pas sur lui le nom du Christ"
-   ],
-   [
-    "B",
-    "devra être appelé par un autre nom ;"
-   ],
-   [
-    "C",
-    "c’est pourquoi, il se trouve à la gauche de Dieu."
-   ],
-   [
-    "D",
-    "Et je voudrais que vous vous souveniez aussi que c’est là le nom que j’ai dit que je vous donnerais,"
-   ],
-   [
-    "E",
-    "qui ne serait jamais effacé,"
-   ],
-   [
-    "F",
-    "si ce n’est par la transgression ;"
-   ],
-   [
-    "F'",
-    "c’est pourquoi, veillez à ne pas transgresser,"
-   ],
-   [
-    "E'",
-    "afin que le nom ne soit pas effacé de votre cœur. Je vous le dis :"
-   ],
-   [
-    "D'",
-    "Je voudrais que vous vous souveniez de toujours retenir le nom écrit dans votre cœur,"
-   ],
-   [
-    "C'",
-    "afin de ne pas vous trouver à la gauche de Dieu,"
-   ],
-   [
-    "B'",
-    "mais que vous entendiez et connaissiez la voix par laquelle vous serez appelés,"
-   ],
-   [
-    "A'",
-    "et aussi le nom par lequel il vous appellera."
-   ]
-  ]
- },
- {
-  "id": "alma29_1-7",
-  "book_idx": 9,
-  "chapter": 29,
-  "verses": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7
-  ],
-  "pattern": "ABBA",
-  "source": "Book of Mormon Central, KnoWhy #355",
-  "lines": [
-   [
-    "A",
-    "Oh, que je voudrais être un ange et satisfaire le souhait de mon cœur, d’aller et de parler avec la trompette de Dieu, d’une voix qui fait trembler la terre, et d’appeler tous les peuples au repentir ! Oui, j’annoncerais à toute âme, comme avec la voix du tonnerre, le repentir et le plan de rédemption, afin qu’elle se repente et vienne à notre Dieu, afin qu’il n’y ait plus de tristesse sur toute la surface de la terre."
-   ],
-   [
-    "B",
-    "Mais voici, je suis un homme, et je pèche dans mon souhait ; car je devrais me contenter des choses que le Seigneur m’a assignées."
-   ],
-   [
-    "Ca",
-    "Je ne devrais pas perturber, dans mon désir, le ferme décret d’un Dieu juste,"
-   ],
-   [
-    "Cb",
-    "car je sais qu’il accorde aux hommes selon leur désir,"
-   ],
-   [
-    "Cc",
-    "que ce soit pour la mort ou pour la vie ;"
-   ],
-   [
-    "Ca'",
-    "oui, je sais qu’il assigne aux hommes,"
-   ],
-   [
-    "Cb'",
-    "oui, décrète pour eux des décrets qui sont inaltérables, selon leur volonté,"
-   ],
-   [
-    "Cc'",
-    "qu’ils soient pour le salut ou pour la destruction."
-   ],
-   [
-    "Ca''",
-    "Oui, et je sais que le bien et le mal sont présents devant tous les hommes ; celui qui ne connaît pas la différence entre le bien et le mal est innocent ; mais à celui qui connaît le bien et le mal,"
-   ],
-   [
-    "Cb''",
-    "il est donné selon son désir,"
-   ],
-   [
-    "Cc''",
-    "qu’il désire le bien ou le mal, la vie ou la mort, la joie ou le remords de conscience ."
-   ],
-   [
-    "B'",
-    "Or, puisque je sais ces choses, pourquoi désirerais-je davantage qu’accomplir l’œuvre à laquelle j’ai été appelé ?"
-   ],
-   [
-    "A'",
-    "Pourquoi désirerais-je être un ange, afin de pouvoir parler à toutes les extrémités de la terre ?"
-   ]
-  ],
-  "pivots": [
-   5,
-   6,
-   7
-  ]
- },
- {
-  "id": "alma34_19-26",
-  "book_idx": 9,
-  "chapter": 34,
-  "verses": [
-   19,
-   20,
-   21,
-   22,
-   23,
-   24,
-   25,
-   26
-  ],
-  "pattern": "ABCDEEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Oui, humiliez-vous et persévérez dans la prière vers lui."
-   ],
-   [
-    "B",
-    "Criez vers lui lorsque vous êtes dans vos champs,"
-   ],
-   [
-    "C",
-    "oui, pour tous vos troupeaux."
-   ],
-   [
-    "D",
-    "Criez vers lui dans vos maisons, oui, pour toute votre maison, le matin, à midi et le soir."
-   ],
-   [
-    "E",
-    "Oui, criez vers lui contre la puissance de vos ennemis."
-   ],
-   [
-    "E'",
-    "Oui, criez vers lui contre le diable, qui est l’ennemi de toute justice ."
-   ],
-   [
-    "D'",
-    "Criez vers lui pour les cultures de vos champs, afin que vous en retiriez la prospérité."
-   ],
-   [
-    "C'",
-    "Criez vers lui pour les troupeaux"
-   ],
-   [
-    "B'",
-    "de vos champs, afin qu’ils s’accroissent."
-   ],
-   [
-    "A'",
-    "Mais ce n’est pas tout ; vous devez déverser votre âme dans vos chambres, et dans vos lieux secrets, et dans votre désert."
-   ]
-  ]
- },
- {
-  "id": "alma36_1-30",
-  "book_idx": 9,
-  "chapter": 36,
-  "verses": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15,
-   16,
-   17,
-   18,
-   19,
-   20,
-   21,
-   22,
-   23,
-   24,
-   25,
-   26,
-   27,
-   28,
-   29,
-   30
-  ],
-  "pattern": "ABCDEFGHIJKLMNOPQQPONMLKJHGFIEDCBA",
-  "source": "John W. Welch (Book of Mormon Central, KnoWhy #355)",
-  "lines": [
-   [
-    "A",
-    "Mon fils, prête l’oreille à mes paroles ;"
-   ],
-   [
-    "B",
-    "car je te jure que si tu gardes les commandements de Dieu, tu prospéreras dans le pays."
-   ],
-   [
-    "C",
-    "Je voudrais que tu fasses comme moi"
-   ],
-   [
-    "D",
-    "et que tu te souviennes de la captivité de nos pères ;"
-   ],
-   [
-    "E",
-    "car ils étaient dans la servitude, et nul ne pouvait les délivrer, si ce n’est le Dieu d’Abraham, et le Dieu d’Isaac, et le Dieu de Jacob,"
-   ],
-   [
-    "F",
-    "et il les a assurément délivrés dans leurs afflictions. Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi ;"
-   ],
-   [
-    "G",
-    "car je sais que quiconque place sa confiance en Dieu"
-   ],
-   [
-    "H",
-    "sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions,"
-   ],
-   [
-    "I",
-    "et sera élevé au dernier jour."
-   ],
-   [
-    "J",
-    "Et je ne voudrais pas que tu penses que je connais par moi-même : non par le temporel, mais par le spirituel, non par l’esprit charnel, mais par Dieu."
-   ],
-   [
-    "K",
-    "Or, voici, je te le dis, si je n’étais pas né de Dieu, je n’aurais pas connu ces choses ; mais, par la bouche de son saint ange, Dieu me les a fait connaître, non pas à cause d’une quelconque dignité de ma part,"
-   ],
-   [
-    "L",
-    "car j’allais partout avec les fils de Mosiah, cherchant à détruire l’Église de Dieu ; mais voici, Dieu envoya son saint ange nous arrêter en chemin. Et voici, il nous parla, comme si c’était la voix du tonnerre, et la terre entière trembla sous nos pieds ; et nous tombâmes tous par terre, car la crainte du Seigneur s’était abattue sur nous. Mais voici, la voix me dit : Lève-toi. Et je me levai, et me tins debout, et vis l’ange. Et il me dit : Si tu veux de toi-même être détruit, ne cherche plus à détruire l’Église de Dieu."
-   ],
-   [
-    "M",
-    "Et il arriva que je tombai par terre ; et ce fut pendant trois jours et trois nuits que je ne pus ouvrir la bouche, ni n’eus l’usage de mes membres. Et l’ange me dit encore des choses qui furent entendues par mes frères, mais je ne les entendis pas ; car lorsque j’entendis les mots : si tu veux être détruit de toi-même, ne cherche plus à détruire l’Église de Dieu, je fus frappé d’une crainte et d’un étonnement si grands, de peur d’être peut-être détruit, que je tombai par terre et que je n’entendis plus rien. Mais j’étais torturé d’un tourment éternel, car mon âme était déchirée au plus haut degré et torturée par tous mes péchés. Oui, je me souvenais de tous mes péchés et de toutes mes iniquités, et à cause de cela, j’étais tourmenté par les souffrances de l’enfer ; oui, je voyais que je m’étais rebellé contre mon Dieu et que je n’avais pas gardé ses saints commandements. Oui, et j’avais assassiné beaucoup de ses enfants, ou plutôt les avais entraînés à la destruction ; oui, en bref, si grandes avaient été mes iniquités,"
-   ],
-   [
-    "N",
-    "que la pensée même de retourner en la présence de mon Dieu torturait mon âme d’une horreur inexprimable. Oh, pensais-je, si je pouvais être banni et être anéanti corps et âme, afin de ne pas être amené à me tenir en la présence de mon Dieu pour être jugé de mes actions !"
-   ],
-   [
-    "O",
-    "Et alors, pendant trois jours et pendant trois nuits, je fus torturé par les souffrances d’une âme damnée ."
-   ],
-   [
-    "P",
-    "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés,"
-   ],
-   [
-    "Q",
-    "voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde."
-   ],
-   [
-    "Q'",
-    "Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur : Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort."
-   ],
-   [
-    "P'",
-    "Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances ; oui, je n’étais plus déchiré par le souvenir de mes péchés."
-   ],
-   [
-    "O'",
-    "Et oh quelle joie, et quelle lumière merveilleuse je vis ! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance. Oui, je te le dis, mon fils, qu’il ne pouvait rien y avoir d’aussi raffiné ni d’aussi cruel que mes souffrances. Oui, et je te le dis encore, mon fils, que d’autre part, il ne peut rien y avoir d’aussi raffiné ni d’aussi doux que ma joie."
-   ],
-   [
-    "N'",
-    "Oui, je pensai voir, tout comme notre père Léhi, Dieu assis sur son trône, entouré d’un concours innombrable d’anges, qui paraissaient chanter et louer leur Dieu ; oui, et mon âme aspirait à être là-bas."
-   ],
-   [
-    "M'",
-    "Mais voici, mes membres reçurent de nouveau leur force, et je me tins debout, et manifestai au peuple que j’étais né de Dieu ."
-   ],
-   [
-    "L'",
-    "Oui, et à partir de ce moment-là jusqu’à maintenant, j’ai travaillé sans cesse, afin d’amener des âmes au repentir, afin de les amener à goûter à la joie extrême à laquelle j’ai goûté, afin qu’elles naissent aussi de Dieu et soient remplies du Saint-Esprit. Oui, et maintenant, voici, ô mon fils, le Seigneur me donne une joie extrêmement grande à cause du fruit de mes labeurs ; car à cause de la parole qu’il m’a donnée, voici,"
-   ],
-   [
-    "K'",
-    "beaucoup sont nés de Dieu, et ont goûté comme j’ai goûté, et ont vu de leurs propres yeux, comme j’ai vu ; c’est pourquoi ils connaissent les choses dont je viens de parler, comme je les connais ;"
-   ],
-   [
-    "J'",
-    "et la connaissance que j’ai est de Dieu."
-   ],
-   [
-    "H'",
-    "Et j’ai été soutenu dans des épreuves et des difficultés de toute espèce, oui, et dans toutes sortes d’afflictions ; oui, Dieu m’a délivré de prison, et des liens, et de la mort ; oui,"
-   ],
-   [
-    "G'",
-    "et je place ma confiance en lui,"
-   ],
-   [
-    "F'",
-    "et il me délivrera encore."
-   ],
-   [
-    "I'",
-    "Et je sais qu’il me ressuscitera au dernier jour, pour demeurer avec lui en gloire ; oui, et je le louerai à jamais,"
-   ],
-   [
-    "E'",
-    "car il a fait sortir nos pères d’Égypte et il a englouti les Égyptiens dans la mer Rouge ; et il les a conduits par son pouvoir dans la terre promise ; oui, et il les a délivrés de temps en temps de la servitude et de la captivité. Oui, et il a aussi emmené nos pères du pays de Jérusalem ; et il les a aussi délivrés de temps en temps, par son pouvoir éternel, de la servitude et de la captivité, jusqu’à ce jour ;"
-   ],
-   [
-    "D'",
-    "et j’ai toujours gardé le souvenir de leur captivité ; oui, et tu devrais aussi, comme moi, garder le souvenir de leur captivité. Mais voici, mon fils, ce n’est pas tout ;"
-   ],
-   [
-    "C'",
-    "car tu devrais savoir, comme je le sais,"
-   ],
-   [
-    "B'",
-    "que si tu gardes les commandements de Dieu, tu prospéreras dans le pays ; et tu devrais savoir aussi que si tu ne gardes pas les commandements de Dieu, tu seras retranché de sa présence."
-   ],
-   [
-    "A'",
-    "Or, cela est selon sa parole."
-   ]
-  ],
-  "pivots": [
-   16,
-   17
-  ]
- },
- {
-  "id": "alma41_13-15",
-  "book_idx": 9,
-  "chapter": 41,
-  "verses": [
-   13,
-   14,
-   15
-  ],
-  "pattern": "ABCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Ô mon fils, ce n’est pas le cas ; mais la signification du mot restauration est de ramener"
-   ],
-   [
-    "B",
-    "le mal au mal, ou le charnel au charnel, ou le diabolique au diabolique —"
-   ],
-   [
-    "w1w2",
-    "le bien à ce qui est bien,"
-   ],
-   [
-    "x1x2",
-    "le droit à ce qui est droit,"
-   ],
-   [
-    "y1y2",
-    "le juste à ce qui est juste,"
-   ],
-   [
-    "z1z2",
-    "le miséricordieux à ce qui est miséricordieux."
-   ],
-   [
-    "C",
-    "C’est pourquoi, mon fils, veille à être"
-   ],
-   [
-    "z2",
-    "miséricordieux envers tes frères ;"
-   ],
-   [
-    "y2",
-    "agis avec justice,"
-   ],
-   [
-    "x2",
-    "juge avec droiture"
-   ],
-   [
-    "w2",
-    "et fais continuellement le bien ; et si tu fais toutes ces choses, alors tu recevras ta récompense ; oui,"
-   ],
-   [
-    "z1",
-    "la miséricorde te sera rendue ;"
-   ],
-   [
-    "y1",
-    "la justice te sera rendue,"
-   ],
-   [
-    "x1",
-    "un jugement droit te sera rendu, et"
-   ],
-   [
-    "w1",
-    "le bien te sera rendu en récompense."
-   ],
-   [
-    "B'",
-    "Car ce que tu envoies au dehors reviendra vers toi et sera rendu ;"
-   ],
-   [
-    "A'",
-    "c’est pourquoi, le mot restauration condamne plus complètement le pécheur et ne le justifie pas du tout."
-   ]
-  ]
- },
- {
-  "id": "hel3_24-26",
-  "book_idx": 10,
-  "chapter": 3,
-  "verses": [
-   24,
-   25,
-   26
-  ],
-  "pattern": "ABCDEDCBA",
-  "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
-  "lines": [
-   [
-    "A",
-    "Et il arriva que, cette même année, il y eut une prospérité extrêmement grande dans l’Église, de sorte qu’il y en eut des milliers"
-   ],
-   [
-    "B",
-    "qui se joignirent à l’Église"
-   ],
-   [
-    "C",
-    "et furent baptisés en vue du repentir."
-   ],
-   [
-    "D",
-    "Et si grande était la prospérité de l’Église et si nombreuses les bénédictions qui étaient déversées sur le peuple,"
-   ],
-   [
-    "E",
-    "que les grands prêtres et les instructeurs en étaient eux-mêmes étonnés au-delà de toute mesure."
-   ],
-   [
-    "D'",
-    "Et il arriva que l’œuvre du Seigneur prospéra"
-   ],
-   [
-    "C'",
-    "au point que l’on baptisa"
-   ],
-   [
-    "B'",
-    "et unit à l’Église de Dieu beaucoup d’âmes,"
-   ],
-   [
-    "A'",
-    "oui, des dizaines de milliers."
-   ]
-  ]
- },
- {
-  "id": "hel6_7-13",
-  "book_idx": 10,
-  "chapter": 6,
-  "verses": [
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13
-  ],
-  "pattern": "ACDDCBA",
-  "source": "Book of Mormon Central, KnoWhy #352",
-  "lines": [
-   [
-    "A",
-    "Et voici, il y eut la paix dans tout le pays,"
-   ],
-   [
-    "Ba",
-    "de sorte que les Néphites allaient"
-   ],
-   [
-    "Bb",
-    "dans toutes les parties du pays où ils le voulaient,"
-   ],
-   [
-    "Bc",
-    "que ce fût parmi les Néphites ou les Lamanites."
-   ],
-   [
-    "Ba'",
-    "Et il arriva que les Lamanites allaient aussi"
-   ],
-   [
-    "Bb'",
-    "partout où ils le voulaient,"
-   ],
-   [
-    "Bc'",
-    "que ce fût parmi les Lamanites ou parmi les Néphites ;"
-   ],
-   [
-    "C",
-    "et ainsi, ils avaient des échanges libres, pour acheter et vendre, et pour obtenir du gain, selon leur désir."
-   ],
-   [
-    "D",
-    "Et il arriva qu’ils devinrent extrêmement riches, tant les Lamanites que les Néphites ; et ils eurent une abondance extrême d’or, et d’argent, et de toutes sortes de métaux précieux, tant dans le pays au sud que dans le pays au nord."
-   ],
-   [
-    "Ea",
-    "Or, le pays au sud"
-   ],
-   [
-    "Eb",
-    "était appelé Léhi,"
-   ],
-   [
-    "Ec",
-    "et le pays au nord"
-   ],
-   [
-    "Ed",
-    "était appelé Mulek,"
-   ],
-   [
-    "Ee",
-    "d’après le nom du fils de Sédécias ;"
-   ],
-   [
-    "Ee'",
-    "car le Seigneur"
-   ],
-   [
-    "Ed'",
-    "avait amené Mulek"
-   ],
-   [
-    "Ec'",
-    "dans le pays au nord"
-   ],
-   [
-    "Eb'",
-    "et Léhi"
-   ],
-   [
-    "Ea'",
-    "dans le pays au sud."
-   ],
-   [
-    "D'",
-    "Et voici, il y avait toutes sortes d’or dans ces deux pays, et d’argent, et de métaux précieux de toute espèce ;"
-   ],
-   [
-    "C'",
-    "et il y avait aussi des ouvriers habiles, qui travaillaient des métaux de toute espèce, et les raffinaient ; et ainsi, ils devinrent riches."
-   ],
-   [
-    "B'",
-    "Et ils cultivèrent du grain en abondance, tant dans le nord que dans le sud ; et ils prospérèrent extrêmement, tant dans le nord que dans le sud. Et ils se multiplièrent et devinrent extrêmement forts dans le pays. Et ils élevèrent beaucoup de troupeaux de gros et de petit bétail, oui, beaucoup de bétail engraissé. Voici, leurs femmes travaillaient et filaient, et faisaient toutes sortes de tissus, du fin lin retors et des tissus de toute espèce pour revêtir leur nudité."
-   ],
-   [
-    "A'",
-    "Et ainsi, la soixante-quatrième année passa dans la paix."
-   ]
-  ],
-  "pivots": [
-   13,
-   14
-  ]
- }
+  {
+    "id": "1ne1_1-3",
+    "book_idx": 1,
+    "chapter": 1,
+    "verses": [
+      1,
+      2,
+      3
+    ],
+    "pattern": "ABCDEFEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Moi, Néphi, étant né de bons parents, je fus, pour cette raison, instruit quelque peu dans toute la science de mon père ; et ayant vu beaucoup d’afflictions au cours de ma vie, ayant néanmoins reçu de grandes faveurs du Seigneur toute ma vie, oui, ayant eu une grande connaissance de la bonté et des mystères de Dieu, pour ces raisons,"
+      ],
+      [
+        "B",
+        "je fais les annales des actes de ma vie."
+      ],
+      [
+        "C",
+        "Oui, je fais"
+      ],
+      [
+        "D",
+        "des annales,"
+      ],
+      [
+        "E",
+        "dans la langue de mon père,"
+      ],
+      [
+        "F",
+        "consistant en la science des Juifs"
+      ],
+      [
+        "E'",
+        "et la langue des Égyptiens."
+      ],
+      [
+        "D'",
+        "Et je sais que les annales"
+      ],
+      [
+        "C'",
+        "que je fais sont vraies,"
+      ],
+      [
+        "B'",
+        "et je les fais de ma propre main,"
+      ],
+      [
+        "A'",
+        "et je les fais selon ma connaissance."
+      ]
+    ]
+  },
+  {
+    "id": "1ne1_16",
+    "book_idx": 1,
+    "chapter": 1,
+    "verses": [
+      16
+    ],
+    "pattern": "ABCDDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et maintenant, moi, Néphi, je ne fais pas un récit complet"
+      ],
+      [
+        "B",
+        "des choses que mon père a écrites,"
+      ],
+      [
+        "C",
+        "car il a écrit beaucoup de choses"
+      ],
+      [
+        "D",
+        "qu’il a vues dans des visions"
+      ],
+      [
+        "D'",
+        "et dans des songes ;"
+      ],
+      [
+        "C'",
+        "et il a aussi écrit beaucoup de choses"
+      ],
+      [
+        "B'",
+        "qu’il a prophétisées et dites à ses enfants,"
+      ],
+      [
+        "A'",
+        "dont je ne ferai pas le récit complet."
+      ]
+    ]
+  },
+  {
+    "id": "1ne2_4-5",
+    "book_idx": 1,
+    "chapter": 2,
+    "verses": [
+      4,
+      5
+    ],
+    "pattern": "ABCCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et il arriva qu’il partit dans le désert. Et il quitta sa maison, et le pays de son héritage, et son or, et son argent, et ses choses précieuses, et ne prit rien d’autre avec lui que sa famille, et des provisions, et des tentes,"
+      ],
+      [
+        "B",
+        "et partit dans le désert."
+      ],
+      [
+        "C",
+        "Et il descendit jusqu’aux régions frontières"
+      ],
+      [
+        "Ca",
+        "près du rivage de la mer Rouge ;"
+      ],
+      [
+        "Cb",
+        "et il voyagea dans le désert"
+      ],
+      [
+        "C'",
+        "dans les régions frontières"
+      ],
+      [
+        "Ca'",
+        "qui sont plus proches de la mer Rouge ;"
+      ],
+      [
+        "Cb'",
+        "et il voyagea"
+      ],
+      [
+        "B'",
+        "dans le désert"
+      ],
+      [
+        "A'",
+        "avec sa famille, qui se composait de ma mère, Sariah, et de mes frères aînés, qui étaient Laman, Lémuel et Sam."
+      ]
+    ]
+  },
+  {
+    "id": "1ne3_3-12",
+    "book_idx": 1,
+    "chapter": 3,
+    "verses": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "pattern": "ABCDEFGGFEDCBA",
+    "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 89–90.",
+    "pivots": [
+      6,
+      7
+    ],
+    "lines": [
+      [
+        "A",
+        "Laban détient les annales des Juifs et la généalogie des ancêtres de Léhi, gravées sur les plaques d’airain."
+      ],
+      [
+        "B",
+        "Léhi commande à ses fils d’aller à la maison de Laban chercher les annales."
+      ],
+      [
+        "C",
+        "Les frères murmurent contre cette tâche difficile."
+      ],
+      [
+        "D",
+        "Néphi est favorisé par le Seigneur parce qu’il n’a pas murmuré."
+      ],
+      [
+        "E",
+        "Néphi répond à son père."
+      ],
+      [
+        "F",
+        "Il promet de faire ce que le Seigneur a commandé."
+      ],
+      [
+        "G",
+        "Il affirme que le Seigneur donne des commandements aux enfants des hommes."
+      ],
+      [
+        "G′",
+        "Il affirme que le Seigneur prépare une voie pour qu’ils puissent accomplir ce qu’il commande."
+      ],
+      [
+        "F′",
+        "La voie préparée permet d’accomplir la tâche confiée."
+      ],
+      [
+        "E′",
+        "Léhi entend les paroles de Néphi et se réjouit."
+      ],
+      [
+        "D′",
+        "Néphi et ses frères entreprennent le voyage vers Jérusalem."
+      ],
+      [
+        "C′",
+        "Les frères se concertent entre eux."
+      ],
+      [
+        "B′",
+        "Laman entre dans la maison de Laban pour lui demander les annales."
+      ],
+      [
+        "A′",
+        "Laman demande à Laban les annales gravées sur les plaques d’airain, qui contiennent la généalogie du père de Néphi."
+      ]
+    ]
+  },
+  {
+    "id": "1ne4_33-35",
+    "book_idx": 1,
+    "chapter": 4,
+    "verses": [
+      33,
+      34,
+      35
+    ],
+    "pattern": "ABCDEFFEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et je lui dis, oui, avec serment,"
+      ],
+      [
+        "B",
+        "qu’il n’avait rien à craindre,"
+      ],
+      [
+        "C",
+        "qu’il serait un homme libre comme nous,"
+      ],
+      [
+        "D",
+        "s’il descendait dans le désert avec nous."
+      ],
+      [
+        "E",
+        "Et je lui parlai aussi, disant : Assurément, le Seigneur nous a commandé"
+      ],
+      [
+        "F",
+        "de faire cette chose ;"
+      ],
+      [
+        "F'",
+        "et ne devons-nous pas être diligents"
+      ],
+      [
+        "E'",
+        "à garder les commandements du Seigneur ?"
+      ],
+      [
+        "D'",
+        "C’est pourquoi, si tu descends dans le désert vers mon père,"
+      ],
+      [
+        "C'",
+        "tu auras une place parmi nous."
+      ],
+      [
+        "B'",
+        "Et il arriva que Zoram prit courage"
+      ],
+      [
+        "A'",
+        "en entendant les paroles que je disais. Or, Zoram était le nom du serviteur ; et il promit qu’il descendrait dans le désert vers notre père. Oui, et il nous fit aussi le serment qu’il demeurerait dorénavant avec nous."
+      ]
+    ]
+  },
+  {
+    "id": "1ne13_26",
+    "book_idx": 1,
+    "chapter": 13,
+    "verses": [
+      26
+    ],
+    "pattern": "ABBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et une fois qu’elles sont sorties des Juifs vers les Gentils par la main des douze apôtres de l’Agneau, tu vois la formation de cette grande et abominable Église, qui est la plus abominable par-dessus toutes les autres Églises ; car voici, elle a ôté de l’Évangile de l’Agneau"
+      ],
+      [
+        "B",
+        "beaucoup de parties qui sont claires et extrêmement précieuses ;"
+      ],
+      [
+        "B'",
+        "et il y a aussi beaucoup d’alliances du Seigneur"
+      ],
+      [
+        "A'",
+        "qu’elle a ôtées."
+      ]
+    ]
+  },
+  {
+    "id": "1ne15_9-11",
+    "book_idx": 1,
+    "chapter": 15,
+    "verses": [
+      9,
+      10,
+      11
+    ],
+    "pattern": "ABCDEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et ils me dirent : Non, car le Seigneur ne nous révèle rien de la sorte."
+      ],
+      [
+        "B",
+        "Voici, je leur dis : Comment se fait-il que vous ne gardiez pas les commandements du Seigneur ?"
+      ],
+      [
+        "C",
+        "Comment se fait-il que vous vouliez périr"
+      ],
+      [
+        "D",
+        "à cause de l’endurcissement de votre cœur ?"
+      ],
+      [
+        "E",
+        "Ne vous souvenez-vous pas des choses que le Seigneur a dites :"
+      ],
+      [
+        "D'",
+        "Si vous ne vous endurcissez pas le cœur"
+      ],
+      [
+        "C'",
+        "et me demandez avec foi, croyant que vous recevrez,"
+      ],
+      [
+        "B'",
+        "étant diligents à garder mes commandements,"
+      ],
+      [
+        "A'",
+        "assurément ces choses vous seront révélées ?"
+      ]
+    ]
+  },
+  {
+    "id": "1ne17_36-39",
+    "book_idx": 1,
+    "chapter": 17,
+    "verses": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "pattern": "ABBBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Voici, le Seigneur a créé la terre afin qu’elle soit habitée ; et il a créé ses enfants afin qu’ils la possèdent."
+      ],
+      [
+        "B",
+        "Et il suscite"
+      ],
+      [
+        "Ba",
+        "une juste nation"
+      ],
+      [
+        "Bc",
+        "et détruit"
+      ],
+      [
+        "Bd",
+        "les nations"
+      ],
+      [
+        "Be",
+        "des méchants."
+      ],
+      [
+        "B'",
+        "Et il emmène"
+      ],
+      [
+        "Be'",
+        "les justes"
+      ],
+      [
+        "Bd'",
+        "dans des pays précieux,"
+      ],
+      [
+        "Bc'",
+        "et les méchants, il les détruit,"
+      ],
+      [
+        "B'",
+        "et il maudit le pays pour eux par leur faute."
+      ],
+      [
+        "A'",
+        "Il règne là-haut dans les cieux, car c’est son trône, et cette terre est son marchepied ."
+      ]
+    ]
+  },
+  {
+    "id": "1ne19_8-10",
+    "book_idx": 1,
+    "chapter": 19,
+    "verses": [
+      8,
+      9,
+      10
+    ],
+    "pattern": "ABCDEEDCBA",
+    "source": "Wyatt, 1 Néphi-Alma, 59",
+    "lines": [
+      [
+        "A",
+        "Et voici, il vient, selon les paroles de l’ange, six cents ans après le moment où mon père quitta Jérusalem."
+      ],
+      [
+        "B",
+        "Et le monde, à cause de son iniquité, le jugera comme n’étant que néant ;"
+      ],
+      [
+        "C",
+        "c’est pourquoi, ils le flagellent, et il le souffre ; et ils le frappent, et il le souffre. Oui, ils crachent sur lui, et il le souffre,"
+      ],
+      [
+        "D",
+        "à cause de sa bonté aimante et de sa longanimité envers les enfants des hommes."
+      ],
+      [
+        "E",
+        "Et le Dieu de nos pères qui furent emmenés hors d’Égypte, hors de servitude, et furent aussi préservés dans le désert par lui,"
+      ],
+      [
+        "E'",
+        "oui, le Dieu d’Abraham, et le Dieu d’Isaac, et le Dieu de Jacob,"
+      ],
+      [
+        "D'",
+        "se livre en tant qu’homme, selon les paroles de l’ange, entre les mains de méchants,"
+      ],
+      [
+        "C'",
+        "pour être élevé, selon les paroles de Zénock, et pour être crucifié, selon les paroles de Néum,"
+      ],
+      [
+        "B'",
+        "et pour être enseveli dans un sépulcre, selon les paroles de Zénos à propos des trois jours de ténèbres,"
+      ],
+      [
+        "A'",
+        "lesquels seraient un signe de sa mort donné à ceux qui habiteraient les îles de la mer, donné plus spécialement à ceux qui sont de la maison d’Israël ."
+      ]
+    ]
+  },
+  {
+    "id": "1ne21_1",
+    "book_idx": 1,
+    "chapter": 21,
+    "verses": [
+      1
+    ],
+    "pattern": "ABCDBCA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et encore : Écoutez, ô maison d’Israël,"
+      ],
+      [
+        "B",
+        "vous tous qui êtes coupés"
+      ],
+      [
+        "C",
+        "et chassés au dehors"
+      ],
+      [
+        "D",
+        "à cause de la méchanceté des pasteurs de mon peuple ; oui,"
+      ],
+      [
+        "B'",
+        "vous tous qui êtes coupés,"
+      ],
+      [
+        "C'",
+        "qui êtes dispersés au dehors,"
+      ],
+      [
+        "A'",
+        "qui êtes de mon peuple, ô maison d’Israël. Iles, écoutez-moi ! Peuples lointains, soyez attentifs ! Le Seigneur m’a appelé dès ma naissance, il m’a nommé dès ma sortie des entrailles maternelles."
+      ]
+    ]
+  },
+  {
+    "id": "1ne22_26",
+    "book_idx": 1,
+    "chapter": 22,
+    "verses": [
+      26
+    ],
+    "pattern": "ABCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et à cause de la justice de son peuple,"
+      ],
+      [
+        "B",
+        "Satan n’a pas de pouvoir ;"
+      ],
+      [
+        "C",
+        "c’est pourquoi, il ne peut être délié pendant de nombreuses années ;"
+      ],
+      [
+        "B'",
+        "car il n’a pas de pouvoir sur le cœur du peuple,"
+      ],
+      [
+        "A'",
+        "car celui-ci demeure dans la justice, et le Saint d’Israël règne ."
+      ]
+    ]
+  },
+  {
+    "id": "2ne1_5-7",
+    "book_idx": 2,
+    "chapter": 1,
+    "verses": [
+      5,
+      6,
+      7
+    ],
+    "pattern": "ACDEDCBA",
+    "source": "Book of Mormon Central, KnoWhy #349",
+    "lines": [
+      [
+        "A",
+        "Mais, dit-il, malgré nos afflictions,"
+      ],
+      [
+        "B1",
+        "nous avons obtenu une terre de promission,"
+      ],
+      [
+        "B2",
+        "une terre qui est préférable à toutes les autres terres,"
+      ],
+      [
+        "B3",
+        "une terre dont le Seigneur Dieu a fait alliance avec moi qu’elle serait"
+      ],
+      [
+        "B4",
+        "une terre pour l’héritage de ma postérité."
+      ],
+      [
+        "C",
+        "Oui, le Seigneur m’a donné, par alliance, cette terre à jamais, à moi et à mes enfants,"
+      ],
+      [
+        "D",
+        "et aussi à tous ceux qui seront emmenés d’autres pays par la main du Seigneur."
+      ],
+      [
+        "E",
+        "C’est pourquoi, moi, Léhi, je prophétise, selon l’inspiration de l’Esprit qui est en moi,"
+      ],
+      [
+        "D'",
+        "que nul ne viendra dans cette terre s’il n’y est amené par la main du Seigneur."
+      ],
+      [
+        "C'",
+        "C’est pourquoi, cette terre est consacrée à ceux qu’il amènera."
+      ],
+      [
+        "B'",
+        "Et s’ils le servent selon les commandements qu’il a donnés, ce sera pour eux une terre de liberté :"
+      ],
+      [
+        "A'",
+        "c’est pourquoi, ils ne seront jamais réduits en captivité ; s’ils le sont, ce sera pour cause d’iniquité ; car si l’iniquité abonde, la terre sera maudite pour eux, mais, pour les justes, elle sera bénie à jamais."
+      ]
+    ]
+  },
+  {
+    "id": "2ne25_24-27",
+    "book_idx": 2,
+    "chapter": 25,
+    "verses": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "pattern": "ABCCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et en dépit du fait que nous croyons au Christ,"
+      ],
+      [
+        "Aa",
+        "nous gardons la loi de Moïse et attendons avec constance le Christ,"
+      ],
+      [
+        "Ab",
+        "jusqu’à ce que la loi soit accomplie."
+      ],
+      [
+        "Ac",
+        "Car c’est à cette fin que la loi a été donnée ;"
+      ],
+      [
+        "B",
+        "c’est pourquoi, la loi est devenue morte pour nous,"
+      ],
+      [
+        "Ba",
+        "et nous sommes rendus vivants dans le Christ à cause de notre foi ;"
+      ],
+      [
+        "Bb",
+        "cependant, nous gardons la loi à cause des commandements."
+      ],
+      [
+        "C",
+        "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ,"
+      ],
+      [
+        "C'",
+        "et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      ],
+      [
+        "B'",
+        "C’est pourquoi, nous parlons de la loi, afin que nos enfants sachent que la loi est morte ; et que, sachant que la loi est morte,"
+      ],
+      [
+        "Ba'",
+        "ils attendent cette vie qui est dans le Christ"
+      ],
+      [
+        "Ac'",
+        "et sachent à quelle fin la loi a été donnée."
+      ],
+      [
+        "Ab'",
+        "Et que lorsque la loi aura été accomplie"
+      ],
+      [
+        "Aa'",
+        "dans le Christ, ils ne s’endurcissent pas le cœur contre lui"
+      ],
+      [
+        "A'",
+        "lorsque la loi devra être abolie."
+      ]
+    ]
+  },
+  {
+    "id": "2ne25_24-27_newton",
+    "book_idx": 2,
+    "chapter": 25,
+    "verses": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "pattern": "ABCDEEDCBA",
+    "source": "Dennis Newton, « Nephi’s Use of Inverted Parallels », Interpreter 22 (2016), p. 96–97.",
+    "pivots": [
+      4,
+      5
+    ],
+    "lines": [
+      [
+        "A",
+        "Les disciples de Néphi gardent la loi de Moïse."
+      ],
+      [
+        "B",
+        "Ils attendent avec constance le Christ jusqu’à ce que la loi soit accomplie."
+      ],
+      [
+        "C",
+        "La loi a été donnée dans un but précis."
+      ],
+      [
+        "D",
+        "La loi est devenue morte pour eux."
+      ],
+      [
+        "E",
+        "Ils sont rendus vivants dans le Christ à cause de leur foi."
+      ],
+      [
+        "E′",
+        "Ils parlent du Christ, se réjouissent en lui, le prêchent et prophétisent de lui."
+      ],
+      [
+        "D′",
+        "Leurs enfants doivent comprendre la mort de la loi."
+      ],
+      [
+        "C′",
+        "Leurs enfants doivent connaître le but pour lequel la loi a été donnée."
+      ],
+      [
+        "B′",
+        "La loi doit être accomplie dans le Christ."
+      ],
+      [
+        "A′",
+        "Le moment viendra où la loi devra être abolie."
+      ]
+    ]
+  },
+  {
+    "id": "jacob1_1-8",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pattern": "ABCDDCBA",
+    "source": "Wyatt, 1 Nephi–Alma, p. 136 (référence bibliographique répertoriée par BYU Studies).",
+    "lines": [
+      [
+        "A",
+        "Néphi donne à Jacob un commandement concernant les petites plaques (v. 1)."
+      ],
+      [
+        "B",
+        "Jacob reçoit la charge d’y écrire les choses extrêmement précieuses et de ne toucher que légèrement à l’histoire du peuple (v. 2)."
+      ],
+      [
+        "C",
+        "Les plaques doivent être préservées et transmises de génération en génération (v. 3)."
+      ],
+      [
+        "D",
+        "Les points principaux des prédications sacrées, révélations et prophéties doivent être gravés et traités à cause du Christ et du peuple (v. 4)."
+      ],
+      [
+        "D'",
+        "La foi et le vif désir ont permis que soient manifestées les choses qui arriveraient au peuple (v. 5)."
+      ],
+      [
+        "C'",
+        "Les révélations et l’esprit de prophétie donnent connaissance du Christ et de son royaume (v. 6)."
+      ],
+      [
+        "B'",
+        "Jacob et ses compagnons travaillent diligemment pour persuader le peuple de venir au Christ et de prendre part à la bonté de Dieu (v. 7)."
+      ],
+      [
+        "A'",
+        "Jacob s’engage à accomplir le commandement de Néphi en appelant tous les hommes à croire au Christ et à prendre sur eux sa croix (v. 8)."
+      ]
+    ],
+    "note": "Le motif ABCDDCBA et la référence à Wyatt sont signalés dans l’index bibliographique de BYU Studies. Les huit formulations françaises sont une répartition explicative de lecture établie à partir du texte officiel ; elles ne prétendent pas reproduire les intitulés exacts de Wyatt."
+  },
+  {
+    "id": "jacob1_9-12",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "pattern": "ABCDDCBA",
+    "source": "Wooten, TR, p. 89; Wyatt, 1 Nephi–Alma, p. 136. Références répertoriées dans l’index bibliographique de BYU Studies.",
+    "lines": [
+      [
+        "A",
+        "Néphi commençait à être vieux."
+      ],
+      [
+        "B",
+        "Il vit qu’il allait bientôt mourir."
+      ],
+      [
+        "C",
+        "Il oignit un homme pour qu’il fût roi et gouverneur de son peuple."
+      ],
+      [
+        "D",
+        "Le peuple avait aimé extrêmement Néphi."
+      ],
+      [
+        "D'",
+        "Il avait été un grand protecteur pour lui et avait manié l’épée de Laban pour le défendre."
+      ],
+      [
+        "C'",
+        "Il avait travaillé toute sa vie au bien-être du peuple."
+      ],
+      [
+        "B'",
+        "Le peuple désirait garder le souvenir de son nom et appelait ses successeurs deuxième Néphi, troisième Néphi, et ainsi de suite."
+      ],
+      [
+        "A'",
+        "Et il arriva que Néphi mourut."
+      ]
+    ],
+    "note": "L’index bibliographique de BYU Studies répertorie Jacob 1:9–12 sous le motif ABCDDCBA, avec deux références : Wooten, TR, p. 89, et Wyatt, 1 Nephi–Alma, p. 136. Le tableau français est une reconstruction explicative à partir du texte officiel ; il ne reproduit pas le découpage original des auteurs."
+  },
+  {
+    "id": "jacob1_11",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      11
+    ],
+    "pattern": "ABCCBA",
+    "source": "Donald W. Parry, The Book of Mormon Text Reformatted according to Parallelistic Patterns (Provo, UT: FARMS, 1992), p. 117. Structure également répertoriée par Fisher, Chiasms.",
+    "lines": [
+      [
+        "A",
+        "Le peuple désirait garder le souvenir du nom de Néphi."
+      ],
+      [
+        "B",
+        "Quiconque régnait à sa place."
+      ],
+      [
+        "C",
+        "Était appelé par le peuple deuxième Néphi, troisième Néphi…"
+      ],
+      [
+        "C'",
+        "Et ainsi de suite, selon le règne des différents rois."
+      ],
+      [
+        "B'",
+        "C’est ainsi qu’ils étaient appelés par le peuple."
+      ],
+      [
+        "A'",
+        "Quel que fût leur nom."
+      ]
+    ]
+  },
+  {
+    "id": "jacob1_11-11_parrybmt117abccbafisherchi",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      11
+    ],
+    "pattern": "ABCCBA / abccba",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 117; ABCCBA; Fisher, Chiasms, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob1_14b-14_parrybmt117118abba",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      14
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 117-118; ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob1_17-19c_wootentr8990abcddcba",
+    "book_idx": 3,
+    "chapter": 1,
+    "verses": [
+      17,
+      18,
+      19
+    ],
+    "verse_suffix_end": "c",
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 89-90, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_1-4_wyatt1nephialma137abccba",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 137, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_2-11_johnsonum14748a1a2bcddcba1",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "pattern": "A1A2BCDDCBA1A2",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 147-48, A1A2BCDDCBA1A2.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_5-10_wyatt1nephialma138abcdeffe",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pattern": "ABCDEFFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 138, ABCDEFFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_6-10_parrybmt118119abcdefghiihg",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pattern": "ABCDEFGHIIHGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 118-119; ABCDEFGHIIHGFEDCBA; Wooten, TR, 90, ABCDEFGHIIHGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_12-21_simmonschiasminjacobaaabcd",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "pattern": "AAABCDDCBAAA",
+    "source": "BYU Studies, Index of Chiasmus — Simmons, Chiasm in Jacob, AAABCDDCBAAA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_13-21_johnsonum148abcdeffedca",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "pattern": "ABCDEFFEDCA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 148, ABCDEFFEDCA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_13-22_ehatpossiblechiasticpatter",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "pattern": "ABCDEFGHIIHGFBDCEA",
+    "source": "BYU Studies, Index of Chiasmus — Ehat, Possible Chiastic Patterns in the Book of Jacob, ABCDEFGHIIHGFBDCEA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_14b-21_wootentr9091abcdefggfedcba",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABCDEFGGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 90-91, ABCDEFGGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_22-23_johnsonum148abba",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      22,
+      23
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 148, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_22-23a_wyatt1nephialma139abba",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      22,
+      23
+    ],
+    "verse_suffix_end": "a",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 139, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_23b-24_johnsonum14849abcddcbawoot",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      23,
+      24
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABCDDCBA / ABCDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 148-49, ABCDDCBA; Wooten, TR, 91, ABCDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_31-35_simmonschiasminjacoba1212b",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "pattern": "A1212BC11DDC12BA",
+    "source": "BYU Studies, Index of Chiasmus — Simmons, Chiasm in Jacob, A1212BC11DDC12BA",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob2_34-5_johnsonum150abcddcba",
+    "book_idx": 3,
+    "chapter": 2,
+    "verses": [
+      34
+    ],
+    "end_chapter": 3,
+    "end_verse": 5,
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 150, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_3-12_simmonschiasminjacobabcba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "pattern": "ABCBA",
+    "source": "BYU Studies, Index of Chiasmus — Simmons, Chiasm in Jacob, ABCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_3b-5b_johnsonum150abcba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      3,
+      4,
+      5
+    ],
+    "verse_suffix_start": "b",
+    "verse_suffix_end": "b",
+    "pattern": "abcba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 150, abcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_5-7_wyatt1nephialma141abba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      5,
+      6,
+      7
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 141, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_6a-6_parrybmt120abbawootentr91a",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      6
+    ],
+    "verse_suffix_start": "a",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 120; ABBA; Wooten, TR, 91, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_7a-7_wootentr91abccba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      7
+    ],
+    "verse_suffix_start": "a",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 91, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_7c-10_johnsonum151abcdcba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "verse_suffix_start": "c",
+    "pattern": "ABCDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 151, ABCDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_8-11b_wyatt1nephialma142abccba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "verse_suffix_end": "b",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 142, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob3_13-4a_johnsonum15152abcdeedcba",
+    "book_idx": 3,
+    "chapter": 3,
+    "verses": [
+      13
+    ],
+    "verse_suffix_end": "a",
+    "end_chapter": 4,
+    "end_verse": 4,
+    "pattern": "ABCDEEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 151-52, ABCDEEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_4-12_johnsonum15253abcd1d2efggf",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "pattern": "ABCD1D2EFGGFED1D2CBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 152-53, ABCD1D2EFGGFED1D2CBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_4b-6c_johnsonum152abcddcba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      4,
+      5,
+      6
+    ],
+    "verse_suffix_start": "b",
+    "verse_suffix_end": "c",
+    "pattern": "abcddcba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 152, abcddcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_5d-5_cfkingppz1abba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      5
+    ],
+    "verse_suffix_start": "d",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 1, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_8b-8_cfkingppz2abba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      8
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 2, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_9",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      9
+    ],
+    "pattern": "ABBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Car voici, c’est par le pouvoir de sa parole"
+      ],
+      [
+        "B",
+        "que l’homme est venu sur la surface de la terre,"
+      ],
+      [
+        "B'",
+        "laquelle terre a été créée"
+      ],
+      [
+        "A'",
+        "par le pouvoir de sa parole. C’est pourquoi, si Dieu a été capable de parler et que le monde fut, et de parler et que l’homme fut créé, oh alors, pourquoi ne serait-il pas capable de commander, selon sa volonté et son bon plaisir, à la terre ou à l’œuvre de ses mains qui se trouve à sa surface ?"
+      ]
+    ]
+  },
+  {
+    "id": "jacob4_9-9_fisherchiasmsabcdefgfedcba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      9
+    ],
+    "pattern": "abcdefgfedcba",
+    "source": "BYU Studies, Index of Chiasmus — Fisher, Chiasms, abcdefgfedcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_9a-9_parrybmt122abbawootentr92a",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      9
+    ],
+    "verse_suffix_start": "a",
+    "pattern": "ABBA / abba",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 122; ABBA; Wooten, TR, 92, ABBA; CF King, PPZ, 2, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_12-14_wyatt1nephialma142abccba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      12,
+      13,
+      14
+    ],
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 142, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_13-13_parryum153abccbajohnsonum1",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      13
+    ],
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry, UM, 153, ABCCBA; Johnson, UM, 153, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_13-14b_cfkingppz3abccba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      13,
+      14
+    ],
+    "verse_suffix_end": "b",
+    "pattern": "abccba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 3, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_14-14_johnsonum15354abcdedcba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      14
+    ],
+    "pattern": "ABCDEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 153-54, ABCDEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_14g-18_linechiasticanddoctrinalel",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "verse_suffix_start": "g",
+    "pattern": "and / ABCDEFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Line, Chiastic and Doctrinal Elegance, 33-34, ABCDEFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob4_15-18_johnsonum154abcba",
+    "book_idx": 3,
+    "chapter": 4,
+    "verses": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "pattern": "ABCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 154, ABCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_1-1_wyatt1nephialma145abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      1
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 145, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_1b-2_wootentr93abbacfkingppz4ab",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      1,
+      2
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABBA / abccab",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 93, ABBA; CF King, PPZ, 4, abccab.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_3-6_johnsonum154abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 154, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_3-77_ehatpossiblechiasticpatter",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "pattern": "I II III IV V V IV III II !",
+    "source": "BYU Studies, Index of Chiasmus — Ehat, Possible Chiastic Patterns in the Book of Jacob, I II III IV V V IV III II !",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_4-6_gutierrezchiasmusabcdecba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      4,
+      5,
+      6
+    ],
+    "pattern": "ABCDECBA",
+    "source": "BYU Studies, Index of Chiasmus — Gutierrez, Chiasmus, ABCDECBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_4d-12_taylorchiasminjacob5abcdef",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "verse_suffix_start": "d",
+    "pattern": "ABCDEFFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Taylor, Chiasm in Jacob 5, ABCDEFFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_7-11_johnsonum15455abcdedbcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "pattern": "ABCDEDBCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 154-55, ABCDEDBCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_7-9_gutierrezchiasmusabcdcbnoa",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      7,
+      8,
+      9
+    ],
+    "pattern": "ABCDCB",
+    "source": "BYU Studies, Index of Chiasmus — Gutierrez, Chiasmus, ABCDCB (no A).",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_7b-10_wyatt1nephialma14546abcddc",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 145-46, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_7b-9_parrybmt123abbamultistruct",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      7,
+      8,
+      9
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 123; ABBA; multistructure.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_11-11_wyatt1nephialma146abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      11
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 146, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_11-13_johnsonum155abcdba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      11,
+      12,
+      13
+    ],
+    "pattern": "ABCDBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 155, ABCDBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_15b-16b_cfkingppz6abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      15,
+      16
+    ],
+    "verse_suffix_start": "b",
+    "verse_suffix_end": "b",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 6, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_17-18_johnsonum15556abcdefghhgfe",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      17,
+      18
+    ],
+    "pattern": "ABCDEFGHHGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 155-56, ABCDEFGHHGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_17c-18c_cfkingppz6abcddcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      17,
+      18
+    ],
+    "verse_suffix_start": "c",
+    "verse_suffix_end": "c",
+    "pattern": "abcddcba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 6, abcddcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_18g-18_cfkingppz6abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      18
+    ],
+    "verse_suffix_start": "g",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 6, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_19b-19_cfkingppz6abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      19
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "Abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 6, Abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_29b-30a_wyatt1nephialma148abccba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      29,
+      30
+    ],
+    "verse_suffix_start": "b",
+    "verse_suffix_end": "a",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 148, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_29c-30a_cfkingppz7abccba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      29,
+      30
+    ],
+    "verse_suffix_start": "c",
+    "verse_suffix_end": "a",
+    "pattern": "abccba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 7, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_31b-36_johnsonum157abcdedcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABCDEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 157, ABCDEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_32-46_ehatpossiblechiasticpatter",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "pattern": "AA(1)Y(2)Z(2)AA(2)Z(3)AA(3)BBCCAA(1)BB(2)AA(3)YW(1)XW(2)VUTSP(1)Q(1)R",
+    "source": "BYU Studies, Index of Chiasmus — Ehat, Possible Chiastic Patterns in the Book of Jacob, PQRSTUVWXYZY(1)Z(1)AA(1)Y(2)Z(2)AA(2)Z(3)AA(3)BBCCAA(1)BB(2)AA(3)YW(1)XW(2)VUTSP(1)Q(1)R.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_36-37_cfkingppz8abcddcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      36,
+      37
+    ],
+    "pattern": "abcddcba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 8, abcddcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_37-48_johnsonum15758abcdefghgfed",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "pattern": "ABCDEFGHGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 157-58, ABCDEFGHGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_41-47a_wyatt1nephialma150abcdeedc",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "verse_suffix_end": "a",
+    "pattern": "ABCDEEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 150, ABCDEEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_46-47_gutierrezchiasmusabcdeedcb",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      46,
+      47
+    ],
+    "pattern": "abcdeedcba",
+    "source": "BYU Studies, Index of Chiasmus — Gutierrez, Chiasmus, abcdeedcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_46d-47_parrybmt125126abcdefedcbaw",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      46,
+      47
+    ],
+    "verse_suffix_start": "d",
+    "pattern": "ABCDEFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 125-126; ABCDEFEDCBA; Wooten, TR, 94-95, ABCDEFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_46f-46_cfkingppz10abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      46
+    ],
+    "verse_suffix_start": "f",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 10, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_47-49_wallacelettertojohnwwelchn",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      47,
+      48,
+      49
+    ],
+    "pattern": "abcdeedcba",
+    "source": "BYU Studies, Index of Chiasmus — Wallace, letter to John W. Welch, November 7, 2004, abcdeedcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_47e-48_cfkingppz10abccba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      47,
+      48
+    ],
+    "verse_suffix_start": "e",
+    "pattern": "abccba",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 10, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_47e-48_wyatt1nephialma151abccba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      47,
+      48
+    ],
+    "verse_suffix_start": "e",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 151, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_49-50_wyatt1nephialma151abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      49,
+      50
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 151, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_49-51_johnsonum15859abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      49,
+      50,
+      51
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 158-59, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_52-52_johnsonum159abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      52
+    ],
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_52-69_johnsonum15961abcdefggfedc",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "pattern": "ABCDEFGGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159-61, ABCDEFGGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_53-54_johnsonum159abcdcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      53,
+      54
+    ],
+    "pattern": "abcdcba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159, abcdcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_53-67_johnsonum15961abcdefggfedc",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "pattern": "ABCDEFGGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159-61, ABCDEFGGFEDCBA",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_55-56_johnsonum159abccba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      55,
+      56
+    ],
+    "pattern": "abccba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_57-58_wyatt1nephialma152abcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      57,
+      58
+    ],
+    "pattern": "ABCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 152, ABCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_57b-58_johnsonum159abcbacfkingppz",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      57,
+      58
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "abcba / abba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 159, abcba; CF King, PPZ, 11, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_59-60_wyatt1nephialma152abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      59,
+      60
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 152, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_61-62_wyatt1nephialma152abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      61,
+      62
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 152, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_61-62a_johnsonum160abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      61,
+      62
+    ],
+    "verse_suffix_end": "a",
+    "pattern": "abba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 160, abba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_61-64_parrybmt127abcddcbamultist",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      61,
+      62,
+      63,
+      64
+    ],
+    "pattern": "ABCDDCBA / ABCDEFGFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 127; ABCDDCBA; multistructure; Wooten, TR, 95-96, ABCDDCBA; Gutierrez, Chiasmus, ABCDEFGFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_61-70_cfkingppz12abcdeffedcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "pattern": "ABCDEFFEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — CF King, PPZ, 12, ABCDEFFEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_63b-63_parrybmt127abbawootentr95a",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      63
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 127; ABBA; Wooten, TR, 95, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_63d-63_parrybmt127abbawootentr95a",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      63
+    ],
+    "verse_suffix_start": "d",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Parry BMT 127; ABBA; Wooten, TR, 95, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_65-66_johnsonum161abcdcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      65,
+      66
+    ],
+    "pattern": "abcdcba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 161, abcdcba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_70-72_johnsonum161abcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      70,
+      71,
+      72
+    ],
+    "pattern": "ABCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 161, ABCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_70c-71_wyatt1nephialma153abba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      70,
+      71
+    ],
+    "verse_suffix_start": "c",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 153, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_73-75_johnsonum16162abcdedcba",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      73,
+      74,
+      75
+    ],
+    "pattern": "ABCDEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 161-62, ABCDEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_76-76_johnsonum162abcbacfkingppz",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      76
+    ],
+    "pattern": "ABCBA / abccba",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 162, ABCBA; CF King, PPZ, 14, abccba.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob5_77-77_wyatt1nephialma154abbacfki",
+    "book_idx": 3,
+    "chapter": 5,
+    "verses": [
+      77
+    ],
+    "pattern": "ABBA / abccab",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 154, ABBA; CF King, PPZ, 14, abccab.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob6_1-1_wyatt1nephialma155abba",
+    "book_idx": 3,
+    "chapter": 6,
+    "verses": [
+      1
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 155, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob6_1-8_johnsonum16263a1a2bcdeedcb",
+    "book_idx": 3,
+    "chapter": 6,
+    "verses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pattern": "A1A2BCDEEDCBA1A2 / ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Johnson, UM, 162-63, A1A2BCDEEDCBA1A2; Wooten, TR, 96-97, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob6_10b-10_wyatt1nephialma156abba",
+    "book_idx": 3,
+    "chapter": 6,
+    "verses": [
+      10
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 156, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob6_11-11_gutierrezchiasmusabba",
+    "book_idx": 3,
+    "chapter": 6,
+    "verses": [
+      11
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Gutierrez, Chiasmus, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob6_13-13_wyatt1nephialma156abba",
+    "book_idx": 3,
+    "chapter": 6,
+    "verses": [
+      13
+    ],
+    "pattern": "ABBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 156, ABBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_4b-6a_wootentr97abcddcba",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      4,
+      5,
+      6
+    ],
+    "verse_suffix_start": "b",
+    "verse_suffix_end": "a",
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 97, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_5b-7_wyatt1nephialma157abcddcba",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      5,
+      6,
+      7
+    ],
+    "verse_suffix_start": "b",
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 157, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_8-12b_wyatt1nephialma158abccba",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "verse_suffix_end": "b",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 158, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_15-21_wyatt1nephialma15859abcdee",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "pattern": "ABCDEEDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 158-59, ABCDEEDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_19-19_wootentr98abcddcba",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      19
+    ],
+    "pattern": "ABCDDCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wooten, TR, 98, ABCDDCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "jacob7_26-27a_wyatt1nephialma159abccba",
+    "book_idx": 3,
+    "chapter": 7,
+    "verses": [
+      26,
+      27
+    ],
+    "verse_suffix_end": "a",
+    "pattern": "ABCCBA",
+    "source": "BYU Studies, Index of Chiasmus — Wyatt, 1 Nephi-Alma, 159, ABCCBA.",
+    "lines": [],
+    "detail_status": "L’index confirme la référence et la ou les formes chiastiques recensées, mais ne reproduit pas ici le découpage interne."
+  },
+  {
+    "id": "mosiah3_1-3",
+    "book_idx": 8,
+    "chapter": 3,
+    "verses": [
+      1,
+      2,
+      3
+    ],
+    "pattern": "ABCDEFEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et en outre, mes frères, je voudrais attirer votre attention, car j’ai encore à vous parler quelque peu ; voici, j’ai des choses à vous dire sur"
+      ],
+      [
+        "B",
+        "ce qui va arriver."
+      ],
+      [
+        "C",
+        "Et les choses que je vais vous dire"
+      ],
+      [
+        "D",
+        "m’ont été révélées par un ange de Dieu."
+      ],
+      [
+        "E",
+        "Et il me dit : Éveille-toi ;"
+      ],
+      [
+        "F",
+        "et je m’éveillai, et voici, il se tenait devant moi."
+      ],
+      [
+        "E'",
+        "Et il me dit : Éveille-toi,"
+      ],
+      [
+        "D'",
+        "et entends les paroles"
+      ],
+      [
+        "C'",
+        "que je vais te dire ;"
+      ],
+      [
+        "B'",
+        "car voici, je suis venu"
+      ],
+      [
+        "A'",
+        "t’annoncer la bonne nouvelle d’une grande joie."
+      ]
+    ]
+  },
+  {
+    "id": "mosiah3_18-19",
+    "book_idx": 8,
+    "chapter": 3,
+    "verses": [
+      18,
+      19
+    ],
+    "pattern": "ABCDEFFEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Car voici, il juge, et son jugement est juste ; et le tout petit enfant qui meurt dans sa prime enfance ne périt pas ; mais les hommes boivent de la damnation pour leur âme s’ils ne s’humilient,"
+      ],
+      [
+        "B",
+        "et ne deviennent comme des petits enfants,"
+      ],
+      [
+        "C",
+        "et ne croient que le salut a été, et est, et sera, dans et par le sang expiatoire du Christ, le Seigneur Omnipotent."
+      ],
+      [
+        "D",
+        "Car l’homme naturel"
+      ],
+      [
+        "E",
+        "est ennemi de Dieu,"
+      ],
+      [
+        "F",
+        "et l’est depuis la chute d’Adam,"
+      ],
+      [
+        "F'",
+        "et le sera pour toujours et à jamais,"
+      ],
+      [
+        "E'",
+        "à moins qu’il"
+      ],
+      [
+        "D'",
+        "ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel,"
+      ],
+      [
+        "C'",
+        "et ne devienne un saint par l’expiation du Christ, le Seigneur,"
+      ],
+      [
+        "B'",
+        "et ne devienne semblable à un enfant,"
+      ],
+      [
+        "A'",
+        "soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      ]
+    ]
+  },
+  {
+    "id": "mosiah5_10-12",
+    "book_idx": 8,
+    "chapter": 5,
+    "verses": [
+      10,
+      11,
+      12
+    ],
+    "pattern": "ABCDEFFEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et maintenant, il arrivera que quiconque ne prend pas sur lui le nom du Christ"
+      ],
+      [
+        "B",
+        "devra être appelé par un autre nom ;"
+      ],
+      [
+        "C",
+        "c’est pourquoi, il se trouve à la gauche de Dieu."
+      ],
+      [
+        "D",
+        "Et je voudrais que vous vous souveniez aussi que c’est là le nom que j’ai dit que je vous donnerais,"
+      ],
+      [
+        "E",
+        "qui ne serait jamais effacé,"
+      ],
+      [
+        "F",
+        "si ce n’est par la transgression ;"
+      ],
+      [
+        "F'",
+        "c’est pourquoi, veillez à ne pas transgresser,"
+      ],
+      [
+        "E'",
+        "afin que le nom ne soit pas effacé de votre cœur. Je vous le dis :"
+      ],
+      [
+        "D'",
+        "Je voudrais que vous vous souveniez de toujours retenir le nom écrit dans votre cœur,"
+      ],
+      [
+        "C'",
+        "afin de ne pas vous trouver à la gauche de Dieu,"
+      ],
+      [
+        "B'",
+        "mais que vous entendiez et connaissiez la voix par laquelle vous serez appelés,"
+      ],
+      [
+        "A'",
+        "et aussi le nom par lequel il vous appellera."
+      ]
+    ]
+  },
+  {
+    "id": "alma29_1-7",
+    "book_idx": 9,
+    "chapter": 29,
+    "verses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pattern": "ABBA",
+    "source": "Book of Mormon Central, KnoWhy #355",
+    "lines": [
+      [
+        "A",
+        "Oh, que je voudrais être un ange et satisfaire le souhait de mon cœur, d’aller et de parler avec la trompette de Dieu, d’une voix qui fait trembler la terre, et d’appeler tous les peuples au repentir ! Oui, j’annoncerais à toute âme, comme avec la voix du tonnerre, le repentir et le plan de rédemption, afin qu’elle se repente et vienne à notre Dieu, afin qu’il n’y ait plus de tristesse sur toute la surface de la terre."
+      ],
+      [
+        "B",
+        "Mais voici, je suis un homme, et je pèche dans mon souhait ; car je devrais me contenter des choses que le Seigneur m’a assignées."
+      ],
+      [
+        "Ca",
+        "Je ne devrais pas perturber, dans mon désir, le ferme décret d’un Dieu juste,"
+      ],
+      [
+        "Cb",
+        "car je sais qu’il accorde aux hommes selon leur désir,"
+      ],
+      [
+        "Cc",
+        "que ce soit pour la mort ou pour la vie ;"
+      ],
+      [
+        "Ca'",
+        "oui, je sais qu’il assigne aux hommes,"
+      ],
+      [
+        "Cb'",
+        "oui, décrète pour eux des décrets qui sont inaltérables, selon leur volonté,"
+      ],
+      [
+        "Cc'",
+        "qu’ils soient pour le salut ou pour la destruction."
+      ],
+      [
+        "Ca''",
+        "Oui, et je sais que le bien et le mal sont présents devant tous les hommes ; celui qui ne connaît pas la différence entre le bien et le mal est innocent ; mais à celui qui connaît le bien et le mal,"
+      ],
+      [
+        "Cb''",
+        "il est donné selon son désir,"
+      ],
+      [
+        "Cc''",
+        "qu’il désire le bien ou le mal, la vie ou la mort, la joie ou le remords de conscience ."
+      ],
+      [
+        "B'",
+        "Or, puisque je sais ces choses, pourquoi désirerais-je davantage qu’accomplir l’œuvre à laquelle j’ai été appelé ?"
+      ],
+      [
+        "A'",
+        "Pourquoi désirerais-je être un ange, afin de pouvoir parler à toutes les extrémités de la terre ?"
+      ]
+    ],
+    "pivots": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "id": "alma34_19-26",
+    "book_idx": 9,
+    "chapter": 34,
+    "verses": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "pattern": "ABCDEEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Oui, humiliez-vous et persévérez dans la prière vers lui."
+      ],
+      [
+        "B",
+        "Criez vers lui lorsque vous êtes dans vos champs,"
+      ],
+      [
+        "C",
+        "oui, pour tous vos troupeaux."
+      ],
+      [
+        "D",
+        "Criez vers lui dans vos maisons, oui, pour toute votre maison, le matin, à midi et le soir."
+      ],
+      [
+        "E",
+        "Oui, criez vers lui contre la puissance de vos ennemis."
+      ],
+      [
+        "E'",
+        "Oui, criez vers lui contre le diable, qui est l’ennemi de toute justice ."
+      ],
+      [
+        "D'",
+        "Criez vers lui pour les cultures de vos champs, afin que vous en retiriez la prospérité."
+      ],
+      [
+        "C'",
+        "Criez vers lui pour les troupeaux"
+      ],
+      [
+        "B'",
+        "de vos champs, afin qu’ils s’accroissent."
+      ],
+      [
+        "A'",
+        "Mais ce n’est pas tout ; vous devez déverser votre âme dans vos chambres, et dans vos lieux secrets, et dans votre désert."
+      ]
+    ]
+  },
+  {
+    "id": "alma36_1-30",
+    "book_idx": 9,
+    "chapter": 36,
+    "verses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "pattern": "ABCDEFGHIJKLMNOPQQPONMLKJHGFIEDCBA",
+    "source": "John W. Welch (Book of Mormon Central, KnoWhy #355)",
+    "lines": [
+      [
+        "A",
+        "Mon fils, prête l’oreille à mes paroles ;"
+      ],
+      [
+        "B",
+        "car je te jure que si tu gardes les commandements de Dieu, tu prospéreras dans le pays."
+      ],
+      [
+        "C",
+        "Je voudrais que tu fasses comme moi"
+      ],
+      [
+        "D",
+        "et que tu te souviennes de la captivité de nos pères ;"
+      ],
+      [
+        "E",
+        "car ils étaient dans la servitude, et nul ne pouvait les délivrer, si ce n’est le Dieu d’Abraham, et le Dieu d’Isaac, et le Dieu de Jacob,"
+      ],
+      [
+        "F",
+        "et il les a assurément délivrés dans leurs afflictions. Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi ;"
+      ],
+      [
+        "G",
+        "car je sais que quiconque place sa confiance en Dieu"
+      ],
+      [
+        "H",
+        "sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions,"
+      ],
+      [
+        "I",
+        "et sera élevé au dernier jour."
+      ],
+      [
+        "J",
+        "Et je ne voudrais pas que tu penses que je connais par moi-même : non par le temporel, mais par le spirituel, non par l’esprit charnel, mais par Dieu."
+      ],
+      [
+        "K",
+        "Or, voici, je te le dis, si je n’étais pas né de Dieu, je n’aurais pas connu ces choses ; mais, par la bouche de son saint ange, Dieu me les a fait connaître, non pas à cause d’une quelconque dignité de ma part,"
+      ],
+      [
+        "L",
+        "car j’allais partout avec les fils de Mosiah, cherchant à détruire l’Église de Dieu ; mais voici, Dieu envoya son saint ange nous arrêter en chemin. Et voici, il nous parla, comme si c’était la voix du tonnerre, et la terre entière trembla sous nos pieds ; et nous tombâmes tous par terre, car la crainte du Seigneur s’était abattue sur nous. Mais voici, la voix me dit : Lève-toi. Et je me levai, et me tins debout, et vis l’ange. Et il me dit : Si tu veux de toi-même être détruit, ne cherche plus à détruire l’Église de Dieu."
+      ],
+      [
+        "M",
+        "Et il arriva que je tombai par terre ; et ce fut pendant trois jours et trois nuits que je ne pus ouvrir la bouche, ni n’eus l’usage de mes membres. Et l’ange me dit encore des choses qui furent entendues par mes frères, mais je ne les entendis pas ; car lorsque j’entendis les mots : si tu veux être détruit de toi-même, ne cherche plus à détruire l’Église de Dieu, je fus frappé d’une crainte et d’un étonnement si grands, de peur d’être peut-être détruit, que je tombai par terre et que je n’entendis plus rien. Mais j’étais torturé d’un tourment éternel, car mon âme était déchirée au plus haut degré et torturée par tous mes péchés. Oui, je me souvenais de tous mes péchés et de toutes mes iniquités, et à cause de cela, j’étais tourmenté par les souffrances de l’enfer ; oui, je voyais que je m’étais rebellé contre mon Dieu et que je n’avais pas gardé ses saints commandements. Oui, et j’avais assassiné beaucoup de ses enfants, ou plutôt les avais entraînés à la destruction ; oui, en bref, si grandes avaient été mes iniquités,"
+      ],
+      [
+        "N",
+        "que la pensée même de retourner en la présence de mon Dieu torturait mon âme d’une horreur inexprimable. Oh, pensais-je, si je pouvais être banni et être anéanti corps et âme, afin de ne pas être amené à me tenir en la présence de mon Dieu pour être jugé de mes actions !"
+      ],
+      [
+        "O",
+        "Et alors, pendant trois jours et pendant trois nuits, je fus torturé par les souffrances d’une âme damnée ."
+      ],
+      [
+        "P",
+        "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés,"
+      ],
+      [
+        "Q",
+        "voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde."
+      ],
+      [
+        "Q'",
+        "Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur : Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort."
+      ],
+      [
+        "P'",
+        "Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances ; oui, je n’étais plus déchiré par le souvenir de mes péchés."
+      ],
+      [
+        "O'",
+        "Et oh quelle joie, et quelle lumière merveilleuse je vis ! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance. Oui, je te le dis, mon fils, qu’il ne pouvait rien y avoir d’aussi raffiné ni d’aussi cruel que mes souffrances. Oui, et je te le dis encore, mon fils, que d’autre part, il ne peut rien y avoir d’aussi raffiné ni d’aussi doux que ma joie."
+      ],
+      [
+        "N'",
+        "Oui, je pensai voir, tout comme notre père Léhi, Dieu assis sur son trône, entouré d’un concours innombrable d’anges, qui paraissaient chanter et louer leur Dieu ; oui, et mon âme aspirait à être là-bas."
+      ],
+      [
+        "M'",
+        "Mais voici, mes membres reçurent de nouveau leur force, et je me tins debout, et manifestai au peuple que j’étais né de Dieu ."
+      ],
+      [
+        "L'",
+        "Oui, et à partir de ce moment-là jusqu’à maintenant, j’ai travaillé sans cesse, afin d’amener des âmes au repentir, afin de les amener à goûter à la joie extrême à laquelle j’ai goûté, afin qu’elles naissent aussi de Dieu et soient remplies du Saint-Esprit. Oui, et maintenant, voici, ô mon fils, le Seigneur me donne une joie extrêmement grande à cause du fruit de mes labeurs ; car à cause de la parole qu’il m’a donnée, voici,"
+      ],
+      [
+        "K'",
+        "beaucoup sont nés de Dieu, et ont goûté comme j’ai goûté, et ont vu de leurs propres yeux, comme j’ai vu ; c’est pourquoi ils connaissent les choses dont je viens de parler, comme je les connais ;"
+      ],
+      [
+        "J'",
+        "et la connaissance que j’ai est de Dieu."
+      ],
+      [
+        "H'",
+        "Et j’ai été soutenu dans des épreuves et des difficultés de toute espèce, oui, et dans toutes sortes d’afflictions ; oui, Dieu m’a délivré de prison, et des liens, et de la mort ; oui,"
+      ],
+      [
+        "G'",
+        "et je place ma confiance en lui,"
+      ],
+      [
+        "F'",
+        "et il me délivrera encore."
+      ],
+      [
+        "I'",
+        "Et je sais qu’il me ressuscitera au dernier jour, pour demeurer avec lui en gloire ; oui, et je le louerai à jamais,"
+      ],
+      [
+        "E'",
+        "car il a fait sortir nos pères d’Égypte et il a englouti les Égyptiens dans la mer Rouge ; et il les a conduits par son pouvoir dans la terre promise ; oui, et il les a délivrés de temps en temps de la servitude et de la captivité. Oui, et il a aussi emmené nos pères du pays de Jérusalem ; et il les a aussi délivrés de temps en temps, par son pouvoir éternel, de la servitude et de la captivité, jusqu’à ce jour ;"
+      ],
+      [
+        "D'",
+        "et j’ai toujours gardé le souvenir de leur captivité ; oui, et tu devrais aussi, comme moi, garder le souvenir de leur captivité. Mais voici, mon fils, ce n’est pas tout ;"
+      ],
+      [
+        "C'",
+        "car tu devrais savoir, comme je le sais,"
+      ],
+      [
+        "B'",
+        "que si tu gardes les commandements de Dieu, tu prospéreras dans le pays ; et tu devrais savoir aussi que si tu ne gardes pas les commandements de Dieu, tu seras retranché de sa présence."
+      ],
+      [
+        "A'",
+        "Or, cela est selon sa parole."
+      ]
+    ],
+    "pivots": [
+      16,
+      17
+    ]
+  },
+  {
+    "id": "alma41_13-15",
+    "book_idx": 9,
+    "chapter": 41,
+    "verses": [
+      13,
+      14,
+      15
+    ],
+    "pattern": "ABCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Ô mon fils, ce n’est pas le cas ; mais la signification du mot restauration est de ramener"
+      ],
+      [
+        "B",
+        "le mal au mal, ou le charnel au charnel, ou le diabolique au diabolique —"
+      ],
+      [
+        "w1w2",
+        "le bien à ce qui est bien,"
+      ],
+      [
+        "x1x2",
+        "le droit à ce qui est droit,"
+      ],
+      [
+        "y1y2",
+        "le juste à ce qui est juste,"
+      ],
+      [
+        "z1z2",
+        "le miséricordieux à ce qui est miséricordieux."
+      ],
+      [
+        "C",
+        "C’est pourquoi, mon fils, veille à être"
+      ],
+      [
+        "z2",
+        "miséricordieux envers tes frères ;"
+      ],
+      [
+        "y2",
+        "agis avec justice,"
+      ],
+      [
+        "x2",
+        "juge avec droiture"
+      ],
+      [
+        "w2",
+        "et fais continuellement le bien ; et si tu fais toutes ces choses, alors tu recevras ta récompense ; oui,"
+      ],
+      [
+        "z1",
+        "la miséricorde te sera rendue ;"
+      ],
+      [
+        "y1",
+        "la justice te sera rendue,"
+      ],
+      [
+        "x1",
+        "un jugement droit te sera rendu, et"
+      ],
+      [
+        "w1",
+        "le bien te sera rendu en récompense."
+      ],
+      [
+        "B'",
+        "Car ce que tu envoies au dehors reviendra vers toi et sera rendu ;"
+      ],
+      [
+        "A'",
+        "c’est pourquoi, le mot restauration condamne plus complètement le pécheur et ne le justifie pas du tout."
+      ]
+    ]
+  },
+  {
+    "id": "hel3_24-26",
+    "book_idx": 10,
+    "chapter": 3,
+    "verses": [
+      24,
+      25,
+      26
+    ],
+    "pattern": "ABCDEDCBA",
+    "source": "Marcel Kahne, La Feuille d'Olivier, « Encore des chiasmes »",
+    "lines": [
+      [
+        "A",
+        "Et il arriva que, cette même année, il y eut une prospérité extrêmement grande dans l’Église, de sorte qu’il y en eut des milliers"
+      ],
+      [
+        "B",
+        "qui se joignirent à l’Église"
+      ],
+      [
+        "C",
+        "et furent baptisés en vue du repentir."
+      ],
+      [
+        "D",
+        "Et si grande était la prospérité de l’Église et si nombreuses les bénédictions qui étaient déversées sur le peuple,"
+      ],
+      [
+        "E",
+        "que les grands prêtres et les instructeurs en étaient eux-mêmes étonnés au-delà de toute mesure."
+      ],
+      [
+        "D'",
+        "Et il arriva que l’œuvre du Seigneur prospéra"
+      ],
+      [
+        "C'",
+        "au point que l’on baptisa"
+      ],
+      [
+        "B'",
+        "et unit à l’Église de Dieu beaucoup d’âmes,"
+      ],
+      [
+        "A'",
+        "oui, des dizaines de milliers."
+      ]
+    ]
+  },
+  {
+    "id": "hel6_7-13",
+    "book_idx": 10,
+    "chapter": 6,
+    "verses": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "pattern": "ACDDCBA",
+    "source": "Book of Mormon Central, KnoWhy #352",
+    "lines": [
+      [
+        "A",
+        "Et voici, il y eut la paix dans tout le pays,"
+      ],
+      [
+        "Ba",
+        "de sorte que les Néphites allaient"
+      ],
+      [
+        "Bb",
+        "dans toutes les parties du pays où ils le voulaient,"
+      ],
+      [
+        "Bc",
+        "que ce fût parmi les Néphites ou les Lamanites."
+      ],
+      [
+        "Ba'",
+        "Et il arriva que les Lamanites allaient aussi"
+      ],
+      [
+        "Bb'",
+        "partout où ils le voulaient,"
+      ],
+      [
+        "Bc'",
+        "que ce fût parmi les Lamanites ou parmi les Néphites ;"
+      ],
+      [
+        "C",
+        "et ainsi, ils avaient des échanges libres, pour acheter et vendre, et pour obtenir du gain, selon leur désir."
+      ],
+      [
+        "D",
+        "Et il arriva qu’ils devinrent extrêmement riches, tant les Lamanites que les Néphites ; et ils eurent une abondance extrême d’or, et d’argent, et de toutes sortes de métaux précieux, tant dans le pays au sud que dans le pays au nord."
+      ],
+      [
+        "Ea",
+        "Or, le pays au sud"
+      ],
+      [
+        "Eb",
+        "était appelé Léhi,"
+      ],
+      [
+        "Ec",
+        "et le pays au nord"
+      ],
+      [
+        "Ed",
+        "était appelé Mulek,"
+      ],
+      [
+        "Ee",
+        "d’après le nom du fils de Sédécias ;"
+      ],
+      [
+        "Ee'",
+        "car le Seigneur"
+      ],
+      [
+        "Ed'",
+        "avait amené Mulek"
+      ],
+      [
+        "Ec'",
+        "dans le pays au nord"
+      ],
+      [
+        "Eb'",
+        "et Léhi"
+      ],
+      [
+        "Ea'",
+        "dans le pays au sud."
+      ],
+      [
+        "D'",
+        "Et voici, il y avait toutes sortes d’or dans ces deux pays, et d’argent, et de métaux précieux de toute espèce ;"
+      ],
+      [
+        "C'",
+        "et il y avait aussi des ouvriers habiles, qui travaillaient des métaux de toute espèce, et les raffinaient ; et ainsi, ils devinrent riches."
+      ],
+      [
+        "B'",
+        "Et ils cultivèrent du grain en abondance, tant dans le nord que dans le sud ; et ils prospérèrent extrêmement, tant dans le nord que dans le sud. Et ils se multiplièrent et devinrent extrêmement forts dans le pays. Et ils élevèrent beaucoup de troupeaux de gros et de petit bétail, oui, beaucoup de bétail engraissé. Voici, leurs femmes travaillaient et filaient, et faisaient toutes sortes de tissus, du fin lin retors et des tissus de toute espèce pour revêtir leur nudité."
+      ],
+      [
+        "A'",
+        "Et ainsi, la soixante-quatrième année passa dans la paix."
+      ]
+    ],
+    "pivots": [
+      13,
+      14
+    ]
+  }
 ]
