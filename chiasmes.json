@@ -761,6 +761,58 @@
   ]
  },
  {
+  "id": "jacob1_1-8",
+  "book_idx": 3,
+  "chapter": 1,
+  "verses": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "pattern": "ABCDDCBA",
+  "source": "Wyatt, 1 Nephi–Alma, p. 136 (référence bibliographique répertoriée par BYU Studies).",
+  "lines": [
+   [
+    "A",
+    "Néphi donne à Jacob un commandement concernant les petites plaques (v. 1)."
+   ],
+   [
+    "B",
+    "Jacob reçoit la charge d’y écrire les choses extrêmement précieuses et de ne toucher que légèrement à l’histoire du peuple (v. 2)."
+   ],
+   [
+    "C",
+    "Les plaques doivent être préservées et transmises de génération en génération (v. 3)."
+   ],
+   [
+    "D",
+    "Les points principaux des prédications sacrées, révélations et prophéties doivent être gravés et traités à cause du Christ et du peuple (v. 4)."
+   ],
+   [
+    "D'",
+    "La foi et le vif désir ont permis que soient manifestées les choses qui arriveraient au peuple (v. 5)."
+   ],
+   [
+    "C'",
+    "Les révélations et l’esprit de prophétie donnent connaissance du Christ et de son royaume (v. 6)."
+   ],
+   [
+    "B'",
+    "Jacob et ses compagnons travaillent diligemment pour persuader le peuple de venir au Christ et de prendre part à la bonté de Dieu (v. 7)."
+   ],
+   [
+    "A'",
+    "Jacob s’engage à accomplir le commandement de Néphi en appelant tous les hommes à croire au Christ et à prendre sur eux sa croix (v. 8)."
+   ]
+  ],
+  "note": "Le motif ABCDDCBA et la référence à Wyatt sont signalés dans l’index bibliographique de BYU Studies. Les huit formulations françaises sont une répartition explicative de lecture établie à partir du texte officiel ; elles ne prétendent pas reproduire les intitulés exacts de Wyatt."
+ },
+ {
   "id": "jacob1_11",
   "book_idx": 3,
   "chapter": 1,
