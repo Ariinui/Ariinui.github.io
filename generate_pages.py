@@ -2825,6 +2825,14 @@ if SITE_CAMEOS:
         </a>
 '''
 
+# Bibliotheque des chiasmes (chiasmes.html, ajoutee le 2026-12-05)
+toc_html += '''
+        <a class="analogy-home-button" href="chiasmes.html">
+            <span class="analogy-home-icon" aria-hidden="true">🔎</span>
+            <span>Chiasmes du Livre de Mormon</span>
+        </a>
+'''
+
 if conf_analogy_issues:
     toc_html += '''
         <a class="analogy-home-button" href="conference-analogies.html">
