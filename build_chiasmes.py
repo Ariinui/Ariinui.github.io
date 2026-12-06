@@ -244,7 +244,9 @@ def verse_texts(book, chap):
 def build(block):
     lines = [l for l in block.strip().splitlines() if l.strip()]
     head, _, src = lines[0].partition('|')
-    bk, chap, vr = head.split()
+    _hp = head.split()
+    suffix = next((t[1:] for t in _hp if t.startswith('#')), '')
+    bk, chap, vr = [t for t in _hp if not t.startswith('#')]
     a, _, b = vr.partition('-')
     verses = list(range(int(a), int(b or a) + 1))
     book = BOOKS[bk]
@@ -270,7 +272,7 @@ def build(block):
         seen.add(lab)
         out.append([shown, full[cuts[i]:cuts[i + 1]].strip()])
     pattern = ''.join(l[0] for l in labels if l[0].isupper() and len(l.rstrip("'")) == 1)
-    cid = f'{bk.lower()}{chap}_{vr}'
+    cid = f'{bk.lower()}{chap}_{vr}' + (f'_{suffix}' if suffix else '')
     return {'id': cid, 'book_idx': book, 'chapter': int(chap), 'verses': verses,
             'pattern': pattern, 'source': src.strip() or SRC, 'lines': out,
             **({'pivots': piv} if piv else {})}, None

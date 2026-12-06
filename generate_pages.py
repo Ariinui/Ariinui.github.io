@@ -2940,7 +2940,7 @@ except FileNotFoundError:
 # (book_idx, chap) -> {premier_verset: chiasme}
 CHIASMES_BY_START = {}
 for _c in CHIASMES:
-    CHIASMES_BY_START.setdefault((_c['book_idx'], _c['chapter']), {})[_c['verses'][0]] = _c
+    CHIASMES_BY_START.setdefault((_c['book_idx'], _c['chapter']), {}).setdefault(_c['verses'][0], []).append(_c)
 
 
 def _chiasme_norm(s):
@@ -3048,12 +3048,13 @@ for book_idx, book in enumerate(bom_book_data, 1):
                 _n, _t = split_verse_number(_v['francais'])
                 if _n is not None:
                     _raw[_n] = _t
-            for _start, _ch in _chap_chiasmes.items():
-                if all(v in _raw for v in _ch['verses']):
-                    _r = render_chiasme(_ch, _raw, book['book_title'], chap_idx)
-                    if _r:
-                        chiasme_tags[_start] = _r[0]
-                        chiasme_blocks.setdefault(_ch['verses'][-1], []).append(_r[1])
+            for _start, _chs in _chap_chiasmes.items():
+                for _ch in _chs:  # plusieurs chiasmes peuvent commencer au meme verset
+                    if all(v in _raw for v in _ch['verses']):
+                        _r = render_chiasme(_ch, _raw, book['book_title'], chap_idx)
+                        if _r:
+                            chiasme_tags[_start] = chiasme_tags.get(_start, '') + _r[0]
+                            chiasme_blocks.setdefault(_ch['verses'][-1], []).append(_r[1])
         for verse in chapter['verses']:
             verse_num, verse_text = split_verse_number(verse['francais'])
             if verse_num is None:
