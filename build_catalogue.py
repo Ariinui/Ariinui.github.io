@@ -8,7 +8,7 @@ import json
 import re
 import sys
 
-BYU_TXT = r'C:/Users/ariin/Desktop/chiasme.txt'
+BYU_TXT = 'byu_index.txt'  # copie de l'index BYU (Desktop/chiasme.txt a ete ecrase le 2026-12-05)
 BOOKS = ['General', 'I Nephi', 'II Nephi', 'Jacob', 'Enos', 'Jarom', 'Omni', 'Words of Mormon',
          'Mosiah', 'Alma', 'Helaman', 'III Nephi', 'IV Nephi', 'Mormon', 'Ether', 'Moroni']
 START, END = '<!--catalogue-byu-->', '<!--/catalogue-byu-->'
