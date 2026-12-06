@@ -4468,5 +4468,77 @@
     "qu’ils ne devaient avoir qu’une seule épouse, et que de concubines ils ne devaient en avoir aucune, et qu’il ne devait pas se commettre de fornication parmi eux."
    ]
   ]
+ },
+ {
+  "id": "jacob3_7_wooten",
+  "book_idx": 3,
+  "chapter": 3,
+  "verses": [
+   7
+  ],
+  "pattern": "ABCCBA",
+  "source": "Wooten, TR, 91 — index BYU Studies ; découpage proposé d’après ce motif",
+  "lines": [
+   [
+    "A",
+    "Voici, leurs maris aiment leurs épouses,"
+   ],
+   [
+    "B",
+    "et leurs épouses aiment leurs maris ;"
+   ],
+   [
+    "C",
+    "et leurs maris et leurs"
+   ],
+   [
+    "C'",
+    "épouses aiment leurs enfants ;"
+   ],
+   [
+    "B'",
+    "et leur incrédulité et leur"
+   ],
+   [
+    "A'",
+    "haine envers vous viennent de l’iniquité de leurs pères ;"
+   ],
+   [
+    "-",
+    "c’est pourquoi, à quel point êtes-vous meilleurs qu’eux aux yeux de votre grand Créateur ?"
+   ]
+  ]
+ },
+ {
+  "id": "jacob4_5_cfking",
+  "book_idx": 3,
+  "chapter": 4,
+  "verses": [
+   5
+  ],
+  "pattern": "abba",
+  "source": "CF King, PPZ, 2 — index BYU Studies ; découpage proposé d’après ce motif",
+  "lines": [
+   [
+    "-",
+    "Voici, ils ont cru au Christ et ont adoré le Père en son nom, et nous aussi, nous adorons le Père en son nom. Et c’est dans ce but que nous gardons la loi de Moïse, celle-ci"
+   ],
+   [
+    "a",
+    "tournant notre âme vers lui ;"
+   ],
+   [
+    "b",
+    "et à cause de cela, elle est sanctifiée pour nous à justice,"
+   ],
+   [
+    "b'",
+    "tout comme il fut compté comme justice à Abraham dans le désert d’avoir été obéissant aux commandements de Dieu"
+   ],
+   [
+    "a'",
+    "en offrant son fils Isaac, ce qui est une similitude de Dieu et de son Fils unique ."
+   ]
+  ]
  }
 ]

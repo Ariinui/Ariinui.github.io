@@ -168,3 +168,29 @@ a'|qu’ils ne devaient avoir qu’une|commandement d’une seule épouse à gar
 coeur: Les Lamanites plus justes, entre temps qui vient et commandement gardé.
 christ: Jésus-Christ est celui qui juge la souillure, pas la peau.
 question: Suis-je plus juste que celui que je méprise ?
+==
+@ Jacob 3 7 | 3:7a | Wooten, TR, 91 | ABCCBA
+titre: Amour et incrédulité
+intro: Amour des familles, haine venue des pères, début du verset 7.
+A|Voici, leurs maris aiment leurs|maris qui aiment leurs épouses
+B|et leurs épouses aiment leurs|épouses qui aiment leurs maris
+C|et leurs maris et leurs|maris et épouses ensemble
+C'|épouses aiment leurs enfants ;|épouses qui aiment leurs enfants
+B'|et leur incrédulité et leur|incrédulité et haine qui viennent des pères
+A'|haine envers vous viennent de|haine envers vous venue de l’iniquité des pères
+-|c’est pourquoi, à quel point|suite du verset après le motif
+coeur: L’amour des enfants, entre amour des époux et haine héritée.
+christ: Jésus-Christ est le Créateur qui juge sans mépris.
+question: Suis-je meilleur qu’eux aux yeux du Créateur ?
+==
+@ Jacob 4 5 | 4:5d | CF King, PPZ, 2 | abba
+titre: Tournant vers lui
+intro: Petit chiasme dans le verset 5, à partir de tournant.
+-|Voici, ils ont cru au|début du verset avant le motif
+a|tournant notre âme vers lui|âme tournée vers lui
+b|et à cause de cela, elle|sanctifiée pour nous à justice
+b'|tout comme il fut compté|compté comme justice à Abraham
+a'|en offrant son fils Isaac,|offrande d’Isaac comme similitude de Dieu et du Fils
+coeur: Sanctifiée à justice, entre âme tournée et offrande.
+christ: Jésus-Christ est la similitude du Fils unique.
+question: Vers qui est-ce que je tourne mon âme ?
