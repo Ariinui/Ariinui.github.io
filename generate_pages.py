@@ -3020,8 +3020,8 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
         base = letter.rstrip("'")
         if letter == '-':
             level = 0
-        elif base[:1].isupper():
-            level = ord(base[0]) - ord('A') + (1 if base[1:2].islower() else 0)
+        elif base[:1].isupper() or (base[:1].islower() and not any(l[:1].isupper() for l in letters)):
+            level = ord(base[0].upper()) - ord('A') + (1 if base[1:2].islower() else 0)
         else:  # sous-lettres (w1, x2...) : un cran sous la plus haute majuscule
             level = max(ord(l[0]) - ord('A') for l in letters if l[:1].isupper()) + 1
         body = underline_christ_names(text, (book_display_title(book_title), chap_idx, verse))

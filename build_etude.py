@@ -68,22 +68,58 @@ def parse(block):
     return loc, ref, author, pattern, meta, out
 
 
+FORCE = '--force' in sys.argv
+
+
+def check(loc, pattern, meta, rows):
+    """Raison de rejet (str) ou '' si le bloc est exploitable."""
+    if loc.split()[0] not in PAGES:
+        return 'livre non gere (page a creer)'
+    real = [r for r in rows if r[0] != '-']
+    if len(real) < 2:
+        return 'moins de 2 lignes'
+    letters = ''.join(re.sub(r"[\d'()]", '', r[0]) for r in real).lower()
+    pat = re.sub(r"[\d'()\s]", '', pattern).lower()
+    if not re.fullmatch(r'[a-z]+', pat) or any(len(re.sub(r"[\d'()]", '', r[0])) != 1 for r in real):
+        return 'lettres/motif non simples'
+    if letters != pat:
+        return 'lettres != motif'
+    bad = sum(1 for r in real if not r[2] or re.search(r'hors chiasme|^reprise|^clôture|^reprise', r[2], re.I))
+    if bad > len(real) * 0.3:
+        return 'correspondances vides/placeholders'
+    if not meta.get('titre') or not meta.get('coeur'):
+        return 'titre/coeur manquant'
+    return ''
+
+
 def main(spec_path):
-    blocks = [b for b in open(spec_path, encoding='utf-8').read().split('\n==') if b.strip()]
+    raw = open(spec_path, encoding='utf-8').read()
+    raw = raw[raw.find('@'):] if '@' in raw else raw  # texte parasite avant le 1er bloc
+    blocks = [b for b in raw.split('\n==') if b.strip()]
     chi = json.load(open('chiasmes.json', encoding='utf-8'))
-    pages = {}
+    have = {e['id'] for e in chi}
+    pages, ok_blocks, rejected = {}, [], []
     for blk in blocks:
+        if not blk.strip().startswith('@'):
+            blk = blk[blk.find('@'):] if '@' in blk else blk
         if 'SAUT' in blk.strip().splitlines()[0]:
             print('saute (plusieurs chapitres) :', blk.strip().splitlines()[0])
             continue
         loc, ref, author, pattern, meta, rows = parse(blk)
         bk, chap, vr = loc.split()
         sfx = slug(author)
+        why = check(loc, pattern, meta, rows)
+        if not why and f"{loc.split()[0].lower()}{loc.split()[1]}_{loc.split()[2]}_{sfx}" in have and not FORCE:
+            why = 'deja fait'
+        if why:
+            rejected.append(f'{ref} {author.split(",")[0]} : {why}')
+            continue
         spec = f'{bk} {chap} {vr} #{sfx} | {author}\n' + '\n'.join(f'{l}|{f}' for l, f, _ in rows)
         c, err = build(spec)
         if not c:
-            print('ERREUR', ref, err)
+            rejected.append(f'{ref} {author.split(",")[0]} : texte introuvable ({err[-40:]})')
             continue
+        ok_blocks.append(blk.strip())
         c['pattern'] = pattern
         c['source'] = f'{author} — index BYU Studies ; découpage proposé d’après ce motif'
         chi = [e for e in chi if e['id'] != c['id']] + [c]
@@ -124,6 +160,10 @@ def main(spec_path):
         pages.setdefault(page, []).append((sid, sec))
         print('ok', disp, author.split(',')[0], pattern)
     json.dump(chi, open('chiasmes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open('etudes_ok.txt', 'w', encoding='utf-8').write('\n==\n'.join(ok_blocks) + ('\n' if ok_blocks else ''))
+    print(f'{len(ok_blocks)} acceptes, {len(rejected)} rejetes')
+    for r in rejected:
+        print('  rejete:', r[:110])
     for page, secs in pages.items():
         t = open(page, encoding='utf-8').read()
         for sid, sec in secs:

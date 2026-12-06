@@ -5,9 +5,11 @@ import sys
 A, S = 'etudes_a_ajouter.txt', 'etudes_spec.txt'
 r = sp.run([sys.executable, '-X', 'utf8', 'build_etude.py', A], capture_output=True, text=True, encoding='utf-8')
 print(r.stdout.strip(), r.stderr.strip()[-300:])
-if 'ERREUR' in r.stdout or r.returncode:
-    sys.exit('Arret : corriger les blocs en erreur (rien pousse).')
-a = open(A, encoding='utf-8').read().strip()
+if r.returncode:
+    sys.exit('Arret (erreur script).')
+a = open('etudes_ok.txt', encoding='utf-8').read().strip()
+if not a:
+    sys.exit('rien d accepte')
 open(S, 'a', encoding='utf-8').write('==\n' + a + '\n')
 open(A, 'w', encoding='utf-8').write('')
 g = sp.run([sys.executable, '-I', '-X', 'utf8', 'generate_pages.py'], capture_output=True, text=True, encoding='utf-8')
