@@ -1743,7 +1743,7 @@
    4
   ],
   "pattern": "ABCCBA",
-  "source": "Wyatt, 1 Nephi-Alma, 137 — index BYU Studies ; découpage proposé d’après ce motif",
+  "source": "Wyatt, 1 Nephi-Alma, 137 — index BYU Studies ; motif confirmé, segmentation française explicative",
   "lines": [
    [
     "A",
@@ -1769,6 +1769,10 @@
     "A'",
     "à la parole du Seigneur que je vous ai donnée."
    ]
+  ],
+  "pivots": [
+   2,
+   3
   ]
  },
  {
