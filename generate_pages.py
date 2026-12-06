@@ -2970,18 +2970,54 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     pivots = {i for i in _cands if abs(i - (n - 1) / 2) <= _d + 1}
     if ch.get('pivots'):  # pivot marque a la main dans la liste
         pivots = set(ch['pivots'])
+    # Couleur par paire (A/A', B/B'...) et mots en echo (gras)
+    _keys = [l.rstrip("'") for l in letters]
+    _order = list(dict.fromkeys(_keys))
+    def _stems(t):
+        return {(w[:6] if len(w) > 6 else w) for w in (x.lower() for x in re.findall(r'\w+', t))
+                if len(w) >= 3 and w not in FR_STOPWORDS and not w.isdigit()}
+    _line_stems = [_stems(t) for _, t in ch['lines']]
+    _echo = []
+    for i, k in enumerate(_keys):
+        other = set()
+        for j, k2 in enumerate(_keys):
+            if j != i and k2 == k:
+                other |= _line_stems[j]
+        _echo.append(_line_stems[i] & other)
+    def _bold(html_s, stems):
+        if not stems:
+            return html_s
+        def _w(m):
+            w = m.group(0); lw = w.lower(); st = lw[:6] if len(lw) > 6 else lw
+            return f'<b class="chiasme-echo">{w}</b>' if (len(lw) >= 3 and st in stems and lw not in FR_STOPWORDS) else w
+        parts = re.split(r'(<[^>]+>)', html_s)
+        return ''.join(x if x.startswith('<') else re.sub(r'\w+', _w, x) for x in parts)
+    # Debut de chaque verset (position dans le texte normalise)
+    _vstart, _p = {}, 0
+    for v in ch['verses']:
+        _vstart[v] = _p
+        _p += len(_chiasme_norm(verse_texts[v])) + 1
     rows, pos = '', 0
     for i, (letter, text) in enumerate(ch['lines']):
         verse = next(v for b, v in bounds if pos < b)
-        pos += len(_chiasme_norm(text)) + 1
+        text = _chiasme_norm(text)
+        _ls, _le = pos, pos + len(text)
+        pos += len(text) + 1
+        # numeros de verset commencant dans cette ligne (marqueurs inseres de la fin vers le debut)
+        for v in sorted((v for v, st in _vstart.items() if _ls <= st < _le), key=lambda v: -_vstart[v]):
+            o = _vstart[v] - _ls
+            text = text[:o] + f'\ue000{v}\ue001' + text[o:]
         base = letter.rstrip("'")
         if base[:1].isupper():
             level = ord(base[0]) - ord('A') + (1 if base[1:2].islower() else 0)
         else:  # sous-lettres (w1, x2...) : un cran sous la plus haute majuscule
             level = max(ord(l[0]) - ord('A') for l in letters if l[:1].isupper()) + 1
         body = underline_christ_names(text, (book_display_title(book_title), chap_idx, verse))
+        body = _bold(body, _echo[i])
+        body = re.sub(r'\ue000(\d+)\ue001', r'<sup class="chiasme-vnum">\1</sup>', body)
         cls = 'chiasme-line chiasme-pivot' if i in pivots else 'chiasme-line'
-        rows += (f'<div class="{cls}" style="--lvl:{level}">'
+        _pc = _order.index(_keys[i]) % 8
+        rows += (f'<div class="{cls} chiasme-c{_pc}" style="--lvl:{level}">'
                  f'<span class="chiasme-letter">{letter}</span>'
                  f'<span class="chiasme-text">{body}</span></div>')
     vrange = (f"{ch['verses'][0]}-{ch['verses'][-1]}" if len(ch['verses']) > 1
@@ -4582,6 +4618,14 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
     text-underline-offset: 3px;
 }
 .chiasme-source { font-size: 0.75em; opacity: 0.6; margin-top: 0.4em; }
+/* Couleur par paire (A/A', B/B'...), mots en echo, numeros de verset */
+.chiasme-line { border-left: 3px solid var(--pc, #4dabff); padding-left: 8px; }
+.chiasme-line .chiasme-letter { color: var(--pc, #4dabff); }
+.chiasme-c0 { --pc: #e8a33d; } .chiasme-c1 { --pc: #4fbf85; } .chiasme-c2 { --pc: #c776d6; }
+.chiasme-c3 { --pc: #e06b6b; } .chiasme-c4 { --pc: #3fb8c2; } .chiasme-c5 { --pc: #9c8cf0; }
+.chiasme-c6 { --pc: #c2a93a; } .chiasme-c7 { --pc: #e889ad; }
+.chiasme-echo { font-weight: 700; color: var(--pc, inherit); }
+.chiasme-vnum { font-size: 0.7em; opacity: 0.65; margin-right: 2px; font-weight: 600; }
 
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -

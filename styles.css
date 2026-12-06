@@ -1332,6 +1332,14 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
     text-underline-offset: 3px;
 }
 .chiasme-source { font-size: 0.75em; opacity: 0.6; margin-top: 0.4em; }
+/* Couleur par paire (A/A', B/B'...), mots en echo, numeros de verset */
+.chiasme-line { border-left: 3px solid var(--pc, #4dabff); padding-left: 8px; }
+.chiasme-line .chiasme-letter { color: var(--pc, #4dabff); }
+.chiasme-c0 { --pc: #e8a33d; } .chiasme-c1 { --pc: #4fbf85; } .chiasme-c2 { --pc: #c776d6; }
+.chiasme-c3 { --pc: #e06b6b; } .chiasme-c4 { --pc: #3fb8c2; } .chiasme-c5 { --pc: #9c8cf0; }
+.chiasme-c6 { --pc: #c2a93a; } .chiasme-c7 { --pc: #e889ad; }
+.chiasme-echo { font-weight: 700; color: var(--pc, inherit); }
+.chiasme-vnum { font-size: 0.7em; opacity: 0.65; margin-right: 2px; font-weight: 600; }
 
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -
