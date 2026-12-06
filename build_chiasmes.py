@@ -268,7 +268,7 @@ def build(block):
     # 2e occurrence d'une etiquette -> prime
     seen, out = set(), []
     for i, lab in enumerate(labels):
-        shown = lab + "'" if (lab in seen and not lab.endswith("'")) else lab
+        shown = lab + "'" if (lab in seen and not lab.endswith("'") and lab != '-') else lab
         seen.add(lab)
         out.append([shown, full[cuts[i]:cuts[i + 1]].strip()])
     pattern = ''.join(l[0] for l in labels if l[0].isupper() and len(l.rstrip("'")) == 1)

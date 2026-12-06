@@ -1340,6 +1340,7 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
 .chiasme-c6 { --pc: #c2a93a; } .chiasme-c7 { --pc: #e889ad; }
 .chiasme-echo { font-weight: 700; color: var(--pc, inherit); }
 .chiasme-vnum { font-size: 0.7em; opacity: 0.65; margin-right: 2px; font-weight: 600; }
+.chiasme-ctx { border-left-color: transparent; opacity: 0.45; font-style: italic; }
 
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -

@@ -2973,9 +2973,11 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     # = ligne(s) de la plus haute lettre simple (E, F...) la/les plus proche(s) du centre
     _bases = [l.rstrip("'") for l in letters]
     _top = max((b for b in _bases if len(b) == 1 and b.isupper()), default=None)
-    _cands = [i for i, b in enumerate(_bases) if b == _top] or list(range(n))
-    _d = min(abs(i - (n - 1) / 2) for i in _cands)
-    pivots = {i for i in _cands if abs(i - (n - 1) / 2) <= _d + 1}
+    _real = [i for i, l in enumerate(letters) if l != '-']  # '-' = texte hors chiasme (demi-verset)
+    _mid = (_real[0] + _real[-1]) / 2 if _real else (n - 1) / 2
+    _cands = [i for i, b in enumerate(_bases) if b == _top] or _real or list(range(n))
+    _d = min(abs(i - _mid) for i in _cands)
+    pivots = {i for i in _cands if abs(i - _mid) <= _d + 1}
     if ch.get('pivots'):  # pivot marque a la main dans la liste
         pivots = set(ch['pivots'])
     # Couleur par paire (A/A', B/B'...) et mots en echo (gras)
@@ -2989,7 +2991,7 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
     for i, k in enumerate(_keys):
         other = set()
         for j, k2 in enumerate(_keys):
-            if j != i and k2 == k:
+            if j != i and k2 == k and k != '-':
                 other |= _line_stems[j]
         _echo.append(_line_stems[i] & other)
     def _bold(html_s, stems):
@@ -3016,7 +3018,9 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
             o = _vstart[v] - _ls
             text = text[:o] + f'\ue000{v}\ue001' + text[o:]
         base = letter.rstrip("'")
-        if base[:1].isupper():
+        if letter == '-':
+            level = 0
+        elif base[:1].isupper():
             level = ord(base[0]) - ord('A') + (1 if base[1:2].islower() else 0)
         else:  # sous-lettres (w1, x2...) : un cran sous la plus haute majuscule
             level = max(ord(l[0]) - ord('A') for l in letters if l[:1].isupper()) + 1
@@ -3024,6 +3028,10 @@ def render_chiasme(ch, verse_texts, book_title, chap_idx):
         body = _bold(body, _echo[i])
         body = re.sub(r'\ue000(\d+)\ue001', r'<sup class="chiasme-vnum">\1</sup>', body)
         cls = 'chiasme-line chiasme-pivot' if i in pivots else 'chiasme-line'
+        if letter == '-':
+            rows += (f'<div class="chiasme-line chiasme-ctx" style="--lvl:0">'
+                     f'<span class="chiasme-letter"></span><span class="chiasme-text">{body}</span></div>')
+            continue
         _pc = _order.index(_keys[i]) % 8
         rows += (f'<div class="{cls} chiasme-c{_pc}" style="--lvl:{level}">'
                  f'<span class="chiasme-letter">{letter}</span>'
@@ -4635,6 +4643,7 @@ html[data-show-chiasmes] .chiasme-close { display: block; margin: 0 0 10px; }
 .chiasme-c6 { --pc: #c2a93a; } .chiasme-c7 { --pc: #e889ad; }
 .chiasme-echo { font-weight: 700; color: var(--pc, inherit); }
 .chiasme-vnum { font-size: 0.7em; opacity: 0.65; margin-right: 2px; font-weight: 600; }
+.chiasme-ctx { border-left-color: transparent; opacity: 0.45; font-style: italic; }
 
 /* Volume 7 (Verse by Verse) : survol de chapitre/plage sans verset precis
    (pas de signet dessus) et libelle "Note"/"Notes" fusionne dans l'entree -
