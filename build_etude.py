@@ -41,7 +41,8 @@ def prime(lab):
 
 
 def parse(block):
-    lines = [l.rstrip() for l in block.strip().splitlines() if l.strip()]
+    # nettoyage d'une reponse collee depuis ChatGPT : « \ » en fin de ligne, apostrophes typographiques des lettres
+    lines = [l.rstrip().rstrip(chr(92)).rstrip() for l in block.strip().splitlines() if l.strip()]
     head = lines[0].lstrip('@').strip()
     loc, ref, author, pattern = [x.strip() for x in head.split('|')]
     meta, rows = {}, []
@@ -51,8 +52,20 @@ def parse(block):
             meta[m.group(1)] = m.group(2)
         else:
             lab, first, corr = (l.split('|') + ['', ''])[:3]
-            rows.append((lab.strip(), first.strip(), corr.strip()))
-    return loc, ref, author, pattern, meta, rows
+            rows.append((lab.strip().replace('′', "'").replace('’', "'"), first.strip(), corr.strip()))
+    # lettres repetees a la suite (A A A ... A' A' A') -> A1 A2 A3 ... A1' A2' A3'
+    out, i = [], 0
+    while i < len(rows):
+        j = i
+        while j + 1 < len(rows) and rows[j + 1][0] == rows[i][0] and rows[i][0] != '-':
+            j += 1
+        for k in range(i, j + 1):
+            lab = rows[k][0]
+            if j > i:
+                lab = lab.rstrip("'") + str(k - i + 1) + ("'" if lab.endswith("'") else '')
+            out.append((lab,) + rows[k][1:])
+        i = j + 1
+    return loc, ref, author, pattern, meta, out
 
 
 def main(spec_path):
@@ -60,6 +73,9 @@ def main(spec_path):
     chi = json.load(open('chiasmes.json', encoding='utf-8'))
     pages = {}
     for blk in blocks:
+        if 'SAUT' in blk.strip().splitlines()[0]:
+            print('saute (plusieurs chapitres) :', blk.strip().splitlines()[0])
+            continue
         loc, ref, author, pattern, meta, rows = parse(blk)
         bk, chap, vr = loc.split()
         sfx = slug(author)
