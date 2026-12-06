@@ -4548,5 +4548,101 @@
     "en offrant son fils Isaac, ce qui est une similitude de Dieu et de son Fils unique ."
    ]
   ]
+ },
+ {
+  "id": "moroni1_1-4_long_potentiels",
+  "book_idx": 15,
+  "chapter": 1,
+  "verses": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "pattern": "ABCDDCBA",
+  "source": "Long, Chiasmes potentiels, p. 4 — motif ABCDDCBA. Le découpage français ci-dessous est une reconstruction explicative à partir du motif référencé, non une transcription vérifiée de Long.",
+  "detail_status": "BYU Studies et la référence bibliographique signalent le motif ABCDDCBA. Les unités françaises ci-dessous constituent une proposition de découpage fondée sur Moroni 1:1-4 ; elles ne doivent pas être attribuées mot pour mot à Long sans consultation de son analyse originale.",
+  "lines": [
+   [
+    "A",
+    "Or, moi, Moroni, après avoir fini d’abréger l’histoire du peuple de Jared,"
+   ],
+   [
+    "B",
+    "j’avais pensé que je n’écrirais pas davantage,"
+   ],
+   [
+    "C",
+    "mais je n’ai pas encore péri ;"
+   ],
+   [
+    "D",
+    "et je ne me fais pas connaître aux Lamanites,"
+   ],
+   [
+    "D′",
+    "de peur qu’ils ne me fassent périr."
+   ],
+   [
+    "C′",
+    "Car voici, leurs guerres entre eux sont extrêmement féroces ; et à cause de leur haine,"
+   ],
+   [
+    "B′",
+    "ils mettent à mort tout Néphite qui ne veut pas nier le Christ. Et moi, Moroni, je ne veux pas nier le Christ ;"
+   ],
+   [
+    "A′",
+    "c’est pourquoi j’erre partout où je peux pour la sécurité de ma vie. […] j’écris encore un petit nombre de choses […] afin qu’elles aient peut-être de la valeur pour mes frères, les Lamanites, un jour futur, selon la volonté du Seigneur."
+   ]
+  ],
+  "pivots": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "moroni1_1-4_vickers",
+  "book_idx": 15,
+  "chapter": 1,
+  "verses": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "pattern": "ABCCBA",
+  "source": "Vickers, Chiasmes dans Moroni — motif ABCCBA. Référence de page non fournie. Le découpage français ci-dessous est une reconstruction explicative, non une transcription vérifiée de Vickers.",
+  "detail_status": "Le motif ABCCBA est attribué à Vickers, Chiasmes dans Moroni. La référence fournie ne précise pas de page ni le découpage textuel exact. Les six unités françaises ci-dessous sont une reconstruction explicative à partir de Moroni 1:1-4.",
+  "lines": [
+   [
+    "A",
+    "Moroni a fini d’abréger l’histoire du peuple de Jared et pense qu’il n’écrira plus."
+   ],
+   [
+    "B",
+    "Il n’a pourtant pas encore péri et ne se fait pas connaître aux Lamanites, de peur qu’ils ne le fassent périr."
+   ],
+   [
+    "C",
+    "Les guerres entre les Lamanites sont extrêmement féroces ; leur haine les conduit à mettre à mort tout Néphite qui refuse de nier le Christ."
+   ],
+   [
+    "C′",
+    "Moroni affirme qu’il ne veut pas nier le Christ."
+   ],
+   [
+    "B′",
+    "Il erre partout où il le peut afin de préserver sa vie."
+   ],
+   [
+    "A′",
+    "Il écrit encore quelques choses, dans l’espoir qu’elles soient utiles à ses frères lamanites dans l’avenir, selon la volonté du Seigneur."
+   ]
+  ],
+  "pivots": [
+   3,
+   4
+  ]
  }
 ]
